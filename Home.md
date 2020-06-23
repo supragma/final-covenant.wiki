@@ -48,6 +48,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
 
 ## Commerce
+### Requirements
+- Black people 25% or more shall get reparations (highest amount)
+- Mexican people 25% or more shall get reparations (lower amount)
 
 ## War
 ### Requirements
@@ -56,3 +59,5 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Each side will flip to fight for the other where the greater of the deals shall be taken
 
 ## Justice
+### Requirements
+- The justice system shall reflect that of the US based system of checks and balances
