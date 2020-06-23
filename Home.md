@@ -32,6 +32,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Environment
 
 ## Marriage, Sex, and Children
+### Requirements
+- Day care shall be provided free of charge
+- A single parent can claim it to be a full time job until the child goes to school
 
 ## Taxes
 
