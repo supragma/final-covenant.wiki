@@ -27,3 +27,25 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no taxes on land
 - A person shall have the right to set up temporary living on the streets with a trailer provided by the government
 
+## Healthcare
+
+## Marriage, Sex, and Children
+
+## Taxes
+
+## Education
+## Requirements
+- All people shall have free education
+- Schools shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
+- Selection process to schools shall be done in a lottery system based on the tier the student is in
+- Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
+
+## Commerce
+
+## War
+### Requirements
+- All war shall be forbidden
+- All arguments which cannot be peacefully resolved shall go to an arbitrator
+- Each side will flip to fight for the other where the greater of the deals shall be taken
+
+## 
