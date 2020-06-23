@@ -52,4 +52,4 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All arguments which cannot be peacefully resolved shall go to an arbitrator
 - Each side will flip to fight for the other where the greater of the deals shall be taken
 
-## 
+## Justice
