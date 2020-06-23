@@ -29,12 +29,16 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Healthcare
 
+## Environment
+
 ## Marriage, Sex, and Children
 
 ## Taxes
 
+## Transportation
+
 ## Education
-## Requirements
+### Requirements
 - All people shall have free education
 - Schools shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
 - Selection process to schools shall be done in a lottery system based on the tier the student is in
