@@ -49,12 +49,14 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person can have sex after they have gone through puberty
 
 ## Taxes
+### Requirements
 - Taxes shall be prorated based on income
 - All income shall be taxed at the same rate regardless of where it came from
 - The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
 - There shall be no loopholes to avoid taxes for corporations
 
 ## Transportation
+### Requirements
 - All gas cars can be traded in for a electric car
 - All public transportation shall be free
 - Rideshare shall be free through self autonomous driving
