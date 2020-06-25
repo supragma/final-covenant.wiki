@@ -73,6 +73,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Black people 25% or more shall get reparations (highest amount)
 - Mexican people 25% or more shall get reparations (lower amount)
 - All things not given for free through the state shall be allowed under a capitalistic system
+- Money shall be tracked through a block chain
 
 ## War
 ### Requirements
