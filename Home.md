@@ -90,3 +90,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Data on individuals shall never be sold
 - Data collection shall require opt-in
 - Cookies shall be allowed only to the domain that placed them
+
+# Religion
+### Requirements
+- There shall be no religion except to worship the Lord
