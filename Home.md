@@ -28,17 +28,36 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person shall have the right to set up temporary living on the streets with a trailer provided by the government
 
 ## Healthcare
+### Requirements
+- Healthcare shall be free for everyone
+- All medical workers shall be employees of the government
 
 ## Environment
+### Requirements
+- Everyone shall do their part not to taint the earth
+- All issues shall be addressed through either manual effort or technology
 
 ## Marriage, Sex, and Children
 ### Requirements
+- A person shall take training before entering their first marriage and thereafter
 - Day care shall be provided free of charge
 - A single parent can claim it to be a full time job until the child goes to school
+- A person can marry as many people as they wanted granted they notify their other spouses
+- A couple must take child rearing training before having a child
+- Failure to pass training will lead to the child being taken away by the state
+- A person can have sex after they have passed sex education
+- A person can have sex after they have gone through puberty
 
 ## Taxes
+- Taxes shall be prorated based on income
+- All income shall be taxed at the same rate regardless of where it came from
+- The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
+- There shall be no loopholes to avoid taxes for corporations
 
 ## Transportation
+- All gas cars can be traded in for a electric car
+- All public transportation shall be free
+- Rideshare shall be free through self autonomous driving
 
 ## Education
 ### Requirements
