@@ -3,7 +3,7 @@ Welcome to the final-covenant wiki!
 This document describes a world wide government which is optimized for people by the people.
 
 # Preface
-The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meeting. Moreover, the systems are not optimizing laws for the embetterment of the environment. Rather we plummet the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord.
+The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meeting. Moreover, the systems are not optimizing laws for the embetterment of the environment. Rather we plummet the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. The ten commandments shall still be in effect.
 
 ## Food
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
