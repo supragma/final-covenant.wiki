@@ -44,7 +44,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A single parent can claim it to be a full time job until the child goes to school
 - A person can marry as many people as they wanted granted they notify their other spouses
 - A couple must take child rearing training before having a child
-- Failure to pass training will lead to the child being taken away by the state
+- Failure to pass training shall lead to the child being taken away by the state
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
 
