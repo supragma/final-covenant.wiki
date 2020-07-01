@@ -82,6 +82,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Mexican people 25% or more shall get reparations (lower amount)
 - All things not given for free through the state shall be allowed under a capitalistic system
 - Money shall be tracked through a block chain
+- Day trading and options trading shall be forbidden
+- Short selling shall be legal
+- If Raj does not understand the financial instrument then it shall be forbidden
 
 ## War
 ### Requirements
