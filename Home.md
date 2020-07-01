@@ -1,3 +1,6 @@
+>> "Wait till you see the movie."
+>> --Raj
+
 Welcome to the final-covenant wiki!
 
 This document describes a world wide government which is optimized for people by the people.
@@ -32,6 +35,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Healthcare shall be free for everyone
 - All medical workers shall be employees of the government
+- Everyone shall have one day off a week to praise to the Lord
 
 ## Environment
 ### Requirements
