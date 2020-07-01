@@ -47,6 +47,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Failure to pass training shall lead to the child being taken away by the state
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
+- All genders shall dress modesty
 
 ## Taxes
 ### Requirements
@@ -57,6 +58,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Transportation
 ### Requirements
+- The prefered method of transportation shall be bicycles or ebikes
 - All gas cars can be traded in for a electric car
 - All public transportation shall be free
 - Rideshare shall be free through self autonomous driving
