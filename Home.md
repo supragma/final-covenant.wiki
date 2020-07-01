@@ -16,6 +16,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Restaurants shall get their food for free but buying it at a restaurant shall not be free
 - All juices shall be cold pressed and organic
 - There shall be no taxes on food staples
+- There shall be no limits on drugs although they must be prescribed by a doctor
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
