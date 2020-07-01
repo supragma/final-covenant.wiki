@@ -96,3 +96,21 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 # Religion
 ### Requirements
 - There shall be no religion except to worship the Lord
+
+# Principles
+People will live by principles in the new world. The following are in order.
+### Requirements
+- Love
+- Kindness
+- Compassion
+- Justice
+- Integrity
+- Honesty
+- Wit (humour) and Joy
+- Honor
+- Loyalty
+- Modesty
+- Generosity
+- Courage
+- Good Temper
+- Temperance
