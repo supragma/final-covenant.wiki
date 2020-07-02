@@ -114,7 +114,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Identical twins or higher shall be registered to allow multiple votes given their DNA is the same
 - People shall be able to self identify their own provinces based on culture
 - There shall be local, regional, federal, and worldwide laws
-- Laws shall be no longer than 1000 words for simplicity sake
+- Laws shall be no longer than 1000 words for simplicity sake and focused as to not stray from the main issue
 - Laws shall be written in simple terms anyone can understand
 - Laws shall be reset every 25 years (one generation)
 
