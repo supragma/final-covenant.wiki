@@ -76,6 +76,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Schools shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
 - Selection process to schools shall be done in a lottery system based on the tier the student is in
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
+- Being a full time student shall get paid as full time employment
 
 ## Commerce
 ### Requirements
@@ -118,6 +119,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Laws shall be written in simple terms anyone can understand
 - Laws shall be reset every 25 years (one generation)
 - [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal
+- Budgets shall always be balanced
 
 # Principles
 People will live by principles in the new world. The following are in order.
