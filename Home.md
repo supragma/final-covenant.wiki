@@ -107,6 +107,16 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - There shall be no religion except to worship the Lord
 
+# Government
+### Requirements
+- The government will be based on a democracy but the benevolent dictator shall have veto power
+- Every person shall get one vote using their DNA as their unique signature
+- Identical twins or higher shall be registered to allow multiple votes given their DNA is the same
+- People shall be able to self identify their own provinces based on culture
+- There shall be local, regional, federal, and worldwide laws
+- Laws shall be no longer than 1000 words for simplicity sake
+- Laws shall be reset every 25 years (one generation)
+
 # Principles
 People will live by principles in the new world. The following are in order.
 ### Requirements
