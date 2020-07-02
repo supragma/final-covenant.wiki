@@ -117,7 +117,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Laws shall be no longer than 1000 words for simplicity sake and focused as to not stray from the main issue
 - Laws shall be written in simple terms anyone can understand
 - Laws shall be reset every 25 years (one generation)
-- [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) shall be illegal
+- [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal
 
 # Principles
 People will live by principles in the new world. The following are in order.
