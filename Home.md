@@ -83,10 +83,11 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Black people 25% or more shall get reparations (highest amount)
 - Mexican people 25% or more shall get reparations (lower amount)
 - All things not given for free through the state shall be allowed under a capitalistic system
-- Money shall be tracked through a block chain
+- Money shall be tracked through a blockchain
 - Day trading and options trading shall be forbidden
 - Short selling shall be legal
 - If Raj does not understand the financial instrument then it shall be forbidden
+- Currency shall be known as GBucks
 
 ## War
 ### Requirements
