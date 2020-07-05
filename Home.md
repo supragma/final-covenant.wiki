@@ -121,6 +121,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Laws shall be reset every 25 years (one generation)
 - [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal
 - Budgets shall always be balanced
+- All elections and political campaigns shall be funded by the government and government only
 
 # Principles
 People will live by principles in the new world. The following are in order.
