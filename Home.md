@@ -9,6 +9,18 @@ This document describes a world wide government which is optimized for people by
 # Preface
 The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meeting. Moreover, the systems are not optimizing laws for the embetterment of the environment. Rather we plummet the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. The ten commandments shall still be in effect.
 
+## Ten Commandments
+- Thou shalt have no other gods before me
+- Honour thy father and thy mother
+- Remember the sabbath day, to keep it holy (which day is up to you)
+- Thou shalt not make unto thee any graven image
+- Thou shalt not take the name of the Lord thy God in vain
+- Thou shalt not kill
+- Thou shalt not commit adultery
+- Thou shalt not steal
+- Thou shalt not bear false witness against thy neighbour
+- Thou shalt not covet
+
 ## Food
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
