@@ -108,6 +108,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Currency shall be known as GBucks
 - The minimum wage shall be determined once a year for full time workers
 - Contractors shall have no minimum wage
+- Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
 
 ## War
 ### Requirements
@@ -116,6 +117,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Each side will flip to fight for the other where the greater of the deals shall be taken
 - Guns shall be forbidden except for single shot rifles for hunting
 - Police shall carry no weapons
+- Nuclear weapons shall be prohibited and banned
+- ALl existing weapons are to be destroyed (minus single shot rifles and antiques)
 
 ## Justice
 ### Requirements
@@ -126,6 +129,15 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Data on individuals shall never be sold
 - Data collection shall require opt-in
 - Cookies shall be allowed only to the domain that placed them
+- All source code shall be [APGL](https://www.gnu.org/licenses/agpl-3.0.en.html)
+- All digital content shall be free and public domain after 10 years time
+
+## Water and Power
+### Requirements
+- Water shall be free up to a given limit designated by local governments
+- Power shall be free up to a given limit designated by local governments until a source of unlimited power if found
+- Nuclear power shall be allowed until a better source comes along
+- Solar power shall be the default type of power
 
 ## Religion
 ### Requirements
