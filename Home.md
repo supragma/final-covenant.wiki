@@ -136,6 +136,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All source code shall be [APGL](https://www.gnu.org/licenses/agpl-3.0.en.html)
 - All digital content shall be free and public domain after 10 years time
 - All encryption shall use homomorphic encryption (quantum computing proof)
+- There shall be no patents on software
 
 ## Water and Power
 ### Requirements
