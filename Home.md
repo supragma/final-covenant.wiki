@@ -142,6 +142,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All encryption shall use homomorphic encryption (quantum computing proof)
 - There shall be no patents on software
 
+## Legal
+### Requirements
+- The punishment shall fit the crime, no more, no less
+
 ## Water and Power
 ### Requirements
 - Water shall be free up to a given limit designated by local governments
