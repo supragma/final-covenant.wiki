@@ -130,7 +130,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All elections and political campaigns shall be funded by the government and government only
 
 ## Rights
-Human have inalienable rights. See the list [here](https://www.un.org/en/universal-declaration-human-rights/). Some rights overlap with the requirements below.
+Human have inalienable rights.
 ### Requirements
 - Universal rights from the [UN](https://www.un.org/en/universal-declaration-human-rights/)
 - Freedom of the press
