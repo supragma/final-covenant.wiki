@@ -80,6 +80,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Selection process to schools shall be done in a lottery system based on the tier the student is in
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
 - Being a full time student shall get paid as full time employment
+- A person shall work at least two years after each college degree
 
 ## Commerce
 ### Requirements
