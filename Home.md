@@ -109,6 +109,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - The minimum wage shall be determined once a year for full time workers
 - Contractors shall have no minimum wage
 - Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
+- Jubilee of debt shall happen after 7 to 30 years depending on the size of the debt
 
 ## War
 ### Requirements
@@ -131,6 +132,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Cookies shall be allowed only to the domain that placed them
 - All source code shall be [APGL](https://www.gnu.org/licenses/agpl-3.0.en.html)
 - All digital content shall be free and public domain after 10 years time
+- All encryption shall use homomorphic encryption (quantum computing proof)
 
 ## Water and Power
 ### Requirements
