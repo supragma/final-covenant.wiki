@@ -111,11 +111,11 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Data collection shall require opt-in
 - Cookies shall be allowed only to the domain that placed them
 
-# Religion
+## Religion
 ### Requirements
 - There shall be no religion except to worship the Lord
 
-# Government
+## Government
 ### Requirements
 - The government will be based on a democracy but the benevolent dictator shall have veto power
 - Every person shall get one vote using their DNA as their unique signature
@@ -129,7 +129,19 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Budgets shall always be balanced
 - All elections and political campaigns shall be funded by the government and government only
 
-# Principles
+## Rights
+Human have inalienable rights. See the list [here](https://www.un.org/en/universal-declaration-human-rights/). Some rights overlap with the requirements below.
+### Requirements
+- Universal rights from the [UN](https://www.un.org/en/universal-declaration-human-rights/)
+- Freedom of the press
+- Freedom of speech
+- Access to internet
+- Access to books
+- Right to remain silent
+- Freedom of assembly
+- Freedom to petition the government
+
+## Principles
 People will live by principles in the new world. The following are in order.
 ### Requirements
 - Love
