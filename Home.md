@@ -92,6 +92,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Short selling shall be legal
 - If Raj does not understand the financial instrument then it shall be forbidden
 - Currency shall be known as GBucks
+- The minimum wage shall be determined once a year for full time workers
+- Contractors shall have no minimum wage
 
 ## War
 ### Requirements
