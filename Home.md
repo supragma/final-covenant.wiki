@@ -90,6 +90,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Cars shall smog check once every 6 months to strict guidelines
 - Smog checks shall be free
 
+## Immigration
+### Requirements
+- People shall be free to move about worldwide as they please
+
 ## Education
 ### Requirements
 - All people shall have free education
