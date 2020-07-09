@@ -140,6 +140,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Power shall be free up to a given limit designated by local governments until a source of unlimited power if found
 - Nuclear power shall be allowed until a better source comes along
 - Solar power shall be the default type of power
+- All wires shall be underground
 
 ## Religion
 ### Requirements
@@ -158,6 +159,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal
 - Budgets shall always be balanced
 - All elections and political campaigns shall be funded by the government and government only
+- Communes shall be encouraged
 
 ## Rights
 Human have inalienable rights.
