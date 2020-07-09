@@ -69,6 +69,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
 - All genders shall dress modesty
+- Divorce shall be granted if any one person of the couple wishes to break it off
+- Before a divorce has taken place the couple shall seek couples therapy
+- Couples therapy shall be required on a monthly basis
 
 ## Taxes
 ### Requirements
