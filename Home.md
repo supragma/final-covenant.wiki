@@ -69,6 +69,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All gas cars can be traded in for a electric car
 - All public transportation shall be free
 - Rideshare shall be free through self autonomous driving
+- There shall be no registration fees or smog check fees
+- Cars shall smog check once every 6 months to strict guidelines
+- Smog checks shall be free
 
 ## Education
 ### Requirements
