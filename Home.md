@@ -21,7 +21,7 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - Thou shalt not bear false witness against thy neighbour
 - Thou shalt not covet
 
-## Food
+## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
 - All food for human, farm animals, and pets shall be organic
@@ -34,6 +34,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - There shall be no taxes on food staples
 - There shall be no limits on drugs although they must be prescribed by a doctor
 - If possible people shall grown their own food
+- Consumption of any food or drug is legal given a parent is present and approves
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
@@ -112,6 +113,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All war shall be forbidden
 - All arguments which cannot be peacefully resolved shall go to an arbitrator
 - Each side will flip to fight for the other where the greater of the deals shall be taken
+- Guns shall be forbidden except for single shot rifles for hunting
+- Police shall carry no weapons
 
 ## Justice
 ### Requirements
