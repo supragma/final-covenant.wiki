@@ -34,6 +34,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - There shall be no taxes on food staples
 - There shall be no limits on drugs although they must be prescribed by a doctor
 - If possible people shall grown their own food
+- All drugs shall be organic (example: OG Kush)
 - Consumption of any food or drug is legal given a parent is present and approves
 
 ## Housing
