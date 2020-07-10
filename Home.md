@@ -18,7 +18,7 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - Thou shalt not kill
 - Thou shalt not commit adultery
 - Thou shalt not steal
-- Thou shalt not bear false witness against thy neighbour
+- Thou shalt not bear false witness against thy neighbor
 - Thou shalt not covet
 
 ## Food and Drugs
@@ -79,13 +79,14 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All income shall be taxed at the same rate regardless of where it came from
 - The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
 - There shall be no loopholes to avoid taxes for corporations
+- Corporations shall pay a flat 35% on all profits
 
 ## Transportation
 ### Requirements
-- The prefered method of transportation shall be bicycles or ebikes
+- The preferred method of transportation shall be bicycles or ebikes
 - All gas cars can be traded in for a electric car
 - All public transportation shall be free
-- Rideshare shall be free through self autonomous driving
+- Ride-share shall be free through self autonomous driving
 - There shall be no registration fees or smog check fees
 - Cars shall smog check once every 6 months to strict guidelines
 - Smog checks shall be free
@@ -126,7 +127,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Guns shall be forbidden except for single shot rifles for hunting
 - Police shall carry no weapons
 - Nuclear weapons shall be prohibited and banned
-- ALl existing weapons are to be destroyed (minus single shot rifles and antiques)
+- All existing weapons are to be destroyed (minus single shot rifles and antiques)
 
 ## Justice
 ### Requirements
