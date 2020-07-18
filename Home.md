@@ -66,7 +66,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Marriage, Sex, and Children
 ### Requirements
-- There shall be no notion of marriage
+- There shall be a notion of marriage but completely optional and without restrictions
 - Day care shall be provided free of charge
 - A single parent can claim it to be a full time job until the child goes to school
 - A person can sexually be with as many people as they wanted granted they notify their other mates
