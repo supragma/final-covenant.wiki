@@ -60,18 +60,15 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Marriage, Sex, and Children
 ### Requirements
-- A person shall take training before entering their first marriage and thereafter
+- There shall be no notion of marriage
 - Day care shall be provided free of charge
 - A single parent can claim it to be a full time job until the child goes to school
-- A person can marry as many people as they wanted granted they notify their other spouses
+- A person can sexually be with as many people as they wanted granted they notify their other mates
 - A couple must take child rearing training before having a child
 - Failure to pass training shall lead to the child being taken away by the state
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
-- All genders shall dress modesty
-- Divorce shall be granted if any one person of the couple wishes to break it off
-- Before a divorce has taken place the couple shall seek couples therapy
-- Couples therapy shall be required on a monthly basis
+- Couples therapy shall be free for all
 
 ## Taxes
 ### Requirements
