@@ -21,6 +21,12 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - Thou shalt not bear false witness against thy neighbor
 - Thou shalt not covet
 
+## Elections
+Leaders shall be voted into office because the Final Covenant believes democracy is the best type of government. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicies. 
+### Requirements
+- [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously
+- Election voters shall have one vote unique via their DNA
+
 ## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
