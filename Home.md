@@ -158,7 +158,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Religion
 ### Requirements
-- There shall be no religion except to worship the Lord
+- There shall be no religion
 
 ## Government
 ### Requirements
