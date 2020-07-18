@@ -25,7 +25,7 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
 - All food for human, farm animals, and pets shall be organic
-- All food shall be non-GMO
+- All food shall be non-GMO (Genetically Modified Organism)
 - Bleach shall be forbidden in food such as bread
 - Food staples shall be freely available for all in all supermarkets and grocery stores
 - Non food staples which has a lower consumption (rate to be determined) shall cost money (an example is truffles)
@@ -34,7 +34,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - There shall be no taxes on food staples
 - There shall be no limits on drugs although they must be prescribed by a doctor
 - If possible people shall grown their own food
-- All drugs shall be organic (example: OG Kush)
+- All drugs shall be organic (example: OG Kush and pure cocaine)
 - Consumption of any food or drug is legal given a parent is present and approves
 
 ## Housing
