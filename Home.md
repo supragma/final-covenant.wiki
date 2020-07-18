@@ -26,6 +26,7 @@ Leaders shall be voted into office because the Final Covenant believes democracy
 ### Requirements
 - [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously
 - Election voters shall have one vote unique via their DNA
+- There shall be no term limits
 
 ## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
