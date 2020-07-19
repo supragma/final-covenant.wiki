@@ -178,6 +178,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Budgets shall always be balanced
 - All elections and political campaigns shall be funded by the government and government only
 - Communes shall be encouraged
+- Each country shall have a representative who gets the number of votes of the population of their country
 
 ## Rights
 Human have inalienable rights.
