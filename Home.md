@@ -199,6 +199,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - There shall be no religion
 - Daily prayer shall be required of every citizen (See Jesus's daily prayer)
+- Prayer shall be encouraged
 
 ## Government
 ### Requirements
