@@ -22,7 +22,7 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - Thou shalt not covet
 
 ## Elections
-Leaders shall be voted into office lower levels of office but the overall government is a benevolent dictatorship. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicies. Elections will be held for local governments. The main leader will be elected by God and the main leader shall appoint leaders for each continent.
+Leaders shall be voted into office for lower levels of office but the overall government is a benevolent dictatorship. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicies. Elections will be held for local governments. The main leader will be elected by God and the main leader shall appoint leaders for each continent.
 ### Requirements
 - [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously
 - Election voters shall have one vote unique via their DNA
