@@ -61,7 +61,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Healthcare shall be free for everyone
 - All medical workers shall be employees of the government
-- Everyone shall have one day off a week to praise to the Lord
+- Everyone shall have one day (Sabbath) off a week to praise to the Lord
 - Blood lipid tests shall be free for those who want them
 
 ## Environment
