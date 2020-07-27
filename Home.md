@@ -179,6 +179,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Public facial recognition shall be banned in public settings
 - If a domain is not used within a year it shall be put up for auction or lost
 - All media shall be fact checked government officials before being released to the public
+- Internet shall be paid for by the government
+- All people shall be issued a basic phone and laptop
 
 ## Legal
 ### Requirements
