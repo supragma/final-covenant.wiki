@@ -43,6 +43,8 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - If possible people shall grown their own food
 - All drugs shall be organic (example: OG Kush and pure cocaine)
 - Consumption of any food or drug is legal given a parent is present and approves
+- Fake meat shall be illegal
+- Meat shall optionally be grown in labs
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
@@ -76,6 +78,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
 - Couples therapy shall be free for all
+- Pedophillia shall be illegal
+- Cloning, test tube babies and designer babies shall be illegal
+- Prostitution shall be legal
+- Abortion shall be legal until the first trimester of the pregnancy ends
 
 ## Taxes
 ### Requirements
@@ -107,6 +113,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
 - Being a full time student shall get paid as full time employment
 - A person shall work at least two years after each college degree
+- There shall be no caste system but only based on merit and good deeds accomplished
+- There shall be different tracks of learning depending on the strengths of the child
 
 ## Commerce
 ### Requirements
@@ -126,6 +134,11 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Commercial real estate shall be based on headcount
 - Companies shall move out of their existing office if half the maximum headcount is achieved
 - Unused land shall be requisitioned
+- All monopolies shall be nationalized
+- Capital investments shall be allocated by the nation for large and small endeavors and the government shall own a portion of the company
+- Open ended initiatives shall be able to get funding through the government for a portion of the company
+- VC firms shall be regulated with founder friendly terms and conditions
+- Grunt work shall be automated
 
 ## War
 ### Requirements
