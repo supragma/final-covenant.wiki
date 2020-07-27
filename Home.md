@@ -45,6 +45,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Consumption of any food or drug is legal given a parent is present and approves
 - Fake meat shall be illegal
 - Meat shall optionally be grown in labs
+- Pharmaceuticals shall be state run and publicly funded
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
@@ -61,11 +62,13 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Healthcare shall be free for everyone
 - All medical workers shall be employees of the government
 - Everyone shall have one day off a week to praise to the Lord
+- Blood lipid tests shall be free for those who want them
 
 ## Environment
 ### Requirements
 - Everyone shall do their part not to taint the earth
 - All issues shall be addressed through either manual effort or technology
+- Mosquitoes, ticks, and fleas shall be eradicated
 
 ## Marriage, Sex, and Children
 ### Requirements
@@ -82,6 +85,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Cloning, test tube babies and designer babies shall be illegal
 - Prostitution shall be legal
 - Abortion shall be legal until the first trimester of the pregnancy ends
+- A person shall not be discriminated based on their sexual preference
 
 ## Taxes
 ### Requirements
@@ -90,6 +94,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
 - There shall be no loopholes to avoid taxes for corporations
 - Corporations shall pay a flat 35% on all profits
+- Inheritance shall be taxed as normal income
 
 ## Transportation
 ### Requirements
@@ -100,6 +105,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no registration fees or smog check fees
 - Cars shall smog check once every 6 months to strict guidelines
 - Smog checks shall be free
+- There shall be noise ordinances on cars and motorcycles
+- Freeways and congested streets shall be expanded by way of eminent domain
+- Phones shall be turned off except to make an emergency phone call or using voice control
 
 ## Immigration
 ### Requirements
@@ -139,6 +147,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Open ended initiatives shall be able to get funding through the government for a portion of the company
 - VC firms shall be regulated with founder friendly terms and conditions
 - Grunt work shall be automated
+- There shall be 2% inflation
+- Minimum wage shall increase with inflation
 
 ## War
 ### Requirements
@@ -153,8 +163,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Justice
 ### Requirements
 - The justice system shall reflect that of the US based system of checks and balances
+- Prisons shall be rated by recinderation rates and publicly funded (See Champ-Dollon Prison from Switzerland)
 
-## Data
+## Data and Media
 ### Requirements
 - Data on individuals shall never be sold
 - Data collection shall require opt-in
@@ -163,6 +174,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All digital content shall be free and public domain after 10 years time
 - All encryption shall use homomorphic encryption (quantum computing proof)
 - There shall be no patents on software
+- Public facial recognition shall be banned in public settings
 
 ## Legal
 ### Requirements
@@ -180,6 +192,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Religion
 ### Requirements
 - There shall be no religion
+- Daily prayer shall be required of every citizen (See Jesus's daily prayer)
 
 ## Government
 ### Requirements
