@@ -123,6 +123,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
 - Jubilee of debt shall happen after 7 to 30 years depending on the size of the debt
 - There shall be public or private institutions which offer credit
+- Commercial real estate shall be based on headcount
+- Companies shall move out of their existing office if half the maximum headcount is achieved
+- Unused land shall be requisitioned
 
 ## War
 ### Requirements
