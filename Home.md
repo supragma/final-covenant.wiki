@@ -108,6 +108,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be noise ordinances on cars and motorcycles
 - Freeways and congested streets shall be expanded by way of eminent domain
 - Phones shall be turned off except to make an emergency phone call or using voice control
+- Wires shall be underground to facilitate flying cars
 
 ## Immigration
 ### Requirements
@@ -149,6 +150,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Grunt work shall be automated
 - There shall be 2% inflation
 - Minimum wage shall increase with inflation
+- All corporations shall use SuPragma software
 
 ## War
 ### Requirements
@@ -176,6 +178,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no patents on software
 - Public facial recognition shall be banned in public settings
 - If a domain is not used within a year it shall be put up for auction or lost
+- All media shall be fact checked government officials before being released to the public
 
 ## Legal
 ### Requirements
