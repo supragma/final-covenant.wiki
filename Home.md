@@ -72,6 +72,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Marriage, Sex, and Children
 ### Requirements
+- Families shall be encouraged
 - There shall be a notion of marriage but completely optional and without restrictions
 - Day care shall be provided free of charge
 - A single parent can claim it to be a full time job until the child goes to school
@@ -195,12 +196,14 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Solar power shall be the default type of power
 - All wires shall be underground
 
-## Religion
+## Individuals and Groups
 ### Requirements
-- There shall be no religion
+- There shall be no organized religion
 - Daily prayer shall be required of every citizen (See Jesus's daily prayer)
 - Prayer shall be encouraged
 - Everyone shall spend one minute of their day counting their blessings
+- Groups, clubs, non-profits, and organizations shall use SuPragma software
+- Individuals shall live by the Platinum Rule (Do unto others as they would want done onto themselves)
 
 ## Government
 ### Requirements
