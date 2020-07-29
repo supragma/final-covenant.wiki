@@ -105,7 +105,6 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Ride-share shall be free through self autonomous driving
 - There shall be no registration fees or smog check fees
 - Cars shall smog check once every 6 months to strict guidelines
-- Smog checks shall be free
 - There shall be noise ordinances on cars and motorcycles
 - Freeways and congested streets shall be expanded by way of eminent domain
 - Phones shall be turned off except to make an emergency phone call or using voice control
