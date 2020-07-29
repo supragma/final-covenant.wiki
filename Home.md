@@ -120,7 +120,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Schools shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
 - Selection process to schools shall be done in a lottery system based on the tier the student is in
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
-- Being a full time student shall get paid as full time employment
+- Being a full time student shall get paid as full time employee
 - A person shall work at least two years after each college degree
 - There shall be no caste system but only based on merit and good deeds accomplished
 - There shall be different tracks of learning depending on the strengths of the child
