@@ -94,7 +94,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All income shall be taxed at the same rate regardless of where it came from
 - The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
 - There shall be no loopholes to avoid taxes for corporations
-- Corporations shall pay a flat 35% on all profits
+- Corporations shall pay a prorated tax on all profits
 - Inheritance shall be taxed as normal income
 
 ## Transportation
