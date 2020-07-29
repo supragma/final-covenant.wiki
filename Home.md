@@ -143,7 +143,6 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Commercial real estate shall be based on headcount
 - Companies shall move out of their existing office if half the maximum headcount is achieved
 - Unused land shall be requisitioned
-- All monopolies shall be nationalized
 - Capital investments shall be allocated by the nation for large and small endeavors and the government shall own a portion of the company
 - Open ended initiatives shall be able to get funding through the government for a portion of the company
 - VC firms shall be regulated with founder friendly terms and conditions
