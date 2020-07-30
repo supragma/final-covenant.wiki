@@ -139,7 +139,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Contractors shall have no minimum wage
 - Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
 - Jubilee of debt shall happen after 7 to 30 years depending on the size of the debt
-- There shall be public or private institutions which offer credit
+- There shall be no public or private institutions which offer credit
 - Commercial real estate shall be based on headcount
 - Companies shall move out of their existing office if half the maximum headcount is achieved
 - Unused land shall be requisitioned
@@ -151,6 +151,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be 2% inflation
 - Minimum wage shall increase with inflation
 - All corporations shall use SuPragma software
+- Corporations shall be allocated carbon credits based on their headcount
+- Carbon credit shall neither be bought or sold
 
 ## War
 ### Requirements
