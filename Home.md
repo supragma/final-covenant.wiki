@@ -60,6 +60,13 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 ### Forbidden animals 
 - Dogs and cats
 - Monkeys and apes
+- Horses and camels
+- Dolphins and whales
+- Rhinos
+- Elephants
+- Bears
+- Manatees
+- Tigers and Lions
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
