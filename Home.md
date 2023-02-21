@@ -61,7 +61,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Dogs and cats
 - Monkeys and apes
 - Horses and camels
-- Dolphins and whales
+- Dolphins, sharks, and whales
 - Rhinos
 - Elephants
 - Bears
