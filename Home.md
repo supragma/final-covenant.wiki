@@ -47,7 +47,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Meat shall optionally be grown in labs
 - Pharmaceuticals shall be state run and publicly funded
 
-### Animals that are kosher
+### God's creations that are kosher
 - Cows
 - Birds
 - Most things from the ocean
