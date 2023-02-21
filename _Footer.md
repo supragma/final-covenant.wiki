@@ -1,1 +1,1 @@
-Visit http://rajsbookoflife.com to join the kingdom of God.
+Visit http://upmortem.com to join the kingdom of God.
