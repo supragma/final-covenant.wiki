@@ -50,7 +50,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 ### Animals that are kosher
 - Cows
 - Birds
-- Anything from the ocean
+- Most things from the ocean
 - Lamb
 - Snake
 - Pigs and hogs
