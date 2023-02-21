@@ -47,6 +47,20 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Meat shall optionally be grown in labs
 - Pharmaceuticals shall be state run and publicly funded
 
+### Animals that are kosher
+- Cows
+- Birds
+- Anything from the ocean
+- Lamb
+- Snake
+- Pigs and hogs
+- Rabbit
+- Insects
+
+### Forbidden animals 
+- Dogs and cats
+- Monkeys and apes
+
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
 ### Requirements
