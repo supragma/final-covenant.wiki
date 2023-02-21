@@ -67,6 +67,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Bears
 - Manatees
 - Tigers and Lions
+- Bats
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
