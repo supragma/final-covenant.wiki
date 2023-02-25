@@ -94,6 +94,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Everyone shall do their part not to taint the earth
 - All issues shall be addressed through either manual effort or technology
 - Mosquitoes, ticks, and fleas shall be eradicated
+- High powered lights that are unnecessary will be banned (Example: Luxor casino)
 
 ## Marriage, Sex, and Children
 ### Requirements
