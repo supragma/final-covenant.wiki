@@ -151,6 +151,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person shall work at least two years after each college degree
 - There shall be no caste system but only based on merit and good deeds accomplished
 - There shall be different tracks of learning depending on the strengths of the child
+- The Bible will be required reading
 
 ## Commerce
 ### Requirements
