@@ -117,6 +117,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Abortion shall be legal until the first trimester of the pregnancy ends
 - A person shall not be discriminated based on their sexual preference
 
+## Clothing
+### Requirements
+- Laundry is state run
+
 ## Taxes
 ### Requirements
 - Taxes shall be prorated based on income
