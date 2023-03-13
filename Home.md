@@ -116,6 +116,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Prostitution shall be legal
 - Abortion shall be legal until the first trimester of the pregnancy ends
 - A person shall not be discriminated based on their sexual preference
+- Sex trafficking shall be illegal
 
 ## Clothing
 ### Requirements
