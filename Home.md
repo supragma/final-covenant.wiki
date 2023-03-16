@@ -71,7 +71,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Bats
 - Humans and aliens
 - Crows, hawks, and eagles
-- No bottom eaters
+- No bottom eaters (except lobster, shrimp, and clams)
 - No only meat eaters
 
 ## Housing
@@ -189,6 +189,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All corporations shall use SuPragma software
 - Corporations shall be allocated carbon credits based on their headcount
 - Carbon credit shall neither be bought or sold
+- Billboards shall be illegal
 
 ## War
 ### Requirements
