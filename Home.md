@@ -83,7 +83,8 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - The new family which shall move in shall meet the square footage requirement
 - There shall be no taxes on land
 - A person shall have the right to set up temporary living on the streets with a trailer provided by the government
-- Weekly cleaniness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied relative to income (with a minimum for those without income). Drawers and closets will not be checked for privacy.  
+- Weekly cleaniness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied relative to income (with a minimum for those without income). Drawers and closets will not be checked for privacy.
+- Yards and gardens shall be maintained. They will be inspected along site the weekly cleaniness checks.  
 
 ## Healthcare
 ### Requirements
