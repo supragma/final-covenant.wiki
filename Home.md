@@ -164,8 +164,11 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Commerce
 ### Requirements
-- Black people 25% or more shall get reparations (highest amount)
-- Mexican people 25% or more shall get reparations (lower amount)
+- All land is state owned
+- Commercial real estate may be rented by companies and individuals at a fair rate
+- Black people 25% or more shall get reparations (25% state sponsored contribution)
+- Mexican people 25% or more shall get reparations (10% state sponsored contribution)
+- Native American people 25% or more shall get reparations (15% state sponsored contributions)
 - All things not given for free through the state shall be allowed under a capitalistic system
 - Money shall be tracked through a blockchain
 - Day trading and options trading shall be forbidden
@@ -180,7 +183,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Commercial real estate shall be based on headcount
 - Companies shall move out of their existing office if half the maximum headcount is achieved
 - Unused land shall be requisitioned
-- Gambling shall be legal and regulated
+- Gambling shall be legal and state operated
 - Capital investments shall be allocated by the nation for large and small endeavors and the government shall own a portion of the company
 - Open ended initiatives shall be able to get funding through the government for a portion of the company
 - VC firms shall be regulated with founder friendly terms and conditions
