@@ -10,16 +10,16 @@ This document describes a world wide government which is optimized for people by
 The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meet. Moreover, the systems are not optimizing laws for the embetterment of the environment. Rather we lay waste to the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. The ten commandments shall still be in effect.
 
 ## Ten Commandments
-- You shall have no other gods before me.
-- You shall not make for yourself an idol or any likeness of what is in heaven above or on the earth beneath or in the water under the earth; you shall not bow down to them or serve them.
-- You shall not take the name of the Lord your God in vain, for the Lord will not hold him guiltless who takes His name in vain.
+- You shall have no other gods before me
+- You shall not make for yourself an idol or any likeness of what is in heaven above or on the earth beneath or in the water under the earth; you shall not bow down to them or serve them
+- You shall not take the name of the Lord your God in vain, for the Lord will not hold him guiltless who takes His name in vain
 - Remember the Sabbath day, to keep it holy. Six days you shall labor and do all your work, but the seventh day is a Sabbath to the Lord your God.
-- Honor your father and your mother, that your days may be prolonged in the land which the Lord your God gives you.
-- You shall not murder.
-- You shall not commit adultery.
-- You shall not steal.
-- You shall not give false testimony against your neighbor.
-- You shall not covet your neighbor's house; you shall not covet your neighbor's wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that belongs to your neighbor.
+- Honor your father and your mother, that your days may be prolonged in the land which the Lord your God gives you
+- You shall not murder
+- You shall not commit adultery
+- You shall not steal
+- You shall not give false testimony against your neighbor
+- You shall not covet your neighbor's house; you shall not covet your neighbor's wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that belongs to your neighbor
 
 ## Elections
 Leaders shall be voted into office for lower levels of office but the overall government is a benevolent dictatorship. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicies. Elections will be held for local governments. The main leader will be elected by God and the main leader shall appoint leaders for each continent.
