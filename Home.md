@@ -166,6 +166,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no caste system but only based on merit and good deeds accomplished
 - There shall be different tracks of learning depending on the strengths of the child
 - The Bible will be required reading
+- This document will be required reading
 
 ## Commerce
 ### Requirements
