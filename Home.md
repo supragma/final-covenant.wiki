@@ -185,15 +185,13 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
 - Jubilee of debt shall happen after 7 to 30 years depending on the size of the debt
 - There shall be no public or private institutions which offer credit
-- Commercial real estate shall be based on headcount
-- Companies shall move out of their existing office if half the maximum headcount is achieved
 - Unused land shall be requisitioned
 - Gambling shall be legal and state operated
-- Capital investments shall be allocated by the nation for large and small endeavors and the government shall own a portion of the company
+- Capital investments shall be allocated by the nation for large and small endeavors and the state shall own a portion of the company
 - Open ended initiatives shall be able to get funding through the government for a portion of the company
-- VC firms shall be regulated with founder friendly terms and conditions
+- Venture capital firms shall be regulated with standardized founder friendly terms and conditions
 - Grunt work shall be automated
-- There shall be 2% inflation
+- There shall be 2% inflation to encourage investment
 - Minimum wage shall increase with inflation
 - All corporations shall use SuPragma software
 - Corporations shall be allocated carbon credits based on their headcount
@@ -205,7 +203,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All war shall be forbidden
 - All arguments which cannot be peacefully resolved shall go to an arbitrator
 - Each side will flip to fight for the other where the greater of the deals shall be taken
-- Guns shall be forbidden except for single shot rifles for hunting
+- Guns shall be forbidden except for single shot rifles and hand guns for hunting
 - Police shall carry no weapons
 - Nuclear weapons shall be prohibited and banned
 - All existing weapons are to be destroyed (minus single shot rifles and antiques)
@@ -226,9 +224,9 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no patents on software
 - Public facial recognition shall be banned in public settings
 - If a domain is not used within a year it shall be put up for auction or lost
-- All media shall be fact checked government officials before being released to the public
+- All main stream media shall be fact checked government officials before being released to the public
 - Internet shall be paid for by the government
-- All people shall be issued a basic phone and laptop
+- All people shall be issued a basic phone, tablet, and laptop
 
 ## Legal
 ### Requirements
@@ -238,7 +236,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Water and Power
 ### Requirements
 - Water shall be free up to a given limit designated by local governments
-- Power shall be free up to a given limit designated by local governments until a source of unlimited power if found
+- Power shall be free up to a given limit designated by local governments until a source of unlimited power is implemented
 - Nuclear power shall be allowed until a better source comes along
 - Solar power shall be the default type of power
 - All wires shall be underground
