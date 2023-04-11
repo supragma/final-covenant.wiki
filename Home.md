@@ -62,7 +62,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Monkeys and apes
 - Horses and camels
 - Dolphins, sharks, and whales
-- Seahorses, cuddlefish, octopus
+- Seahorses, cuddlefish, octopus, eel, and squid
 - Rhinos
 - Elephants
 - Bears
@@ -71,7 +71,6 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Bats
 - Humans and aliens
 - Crows, hawks, and eagles
-- No bottom eaters (except lobster, shrimp, and clams)
 - No only meat eaters
 
 ## Housing
