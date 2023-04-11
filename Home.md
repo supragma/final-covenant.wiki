@@ -81,13 +81,13 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - When a family moves from a residence a lottery shall take place for the new tenants
 - The new family which shall move in shall meet the square footage requirement
 - There shall be no taxes on land
-- A person shall have the right to set up temporary living on the streets with a trailer provided by the government
+- A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government
 - Weekly cleaniness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied relative to income (with a minimum for those without income). Drawers and closets will not be checked for privacy.
-- Yards and gardens shall be maintained. They will be inspected along site the weekly cleaniness checks.  
+- Yards and gardens shall be maintained. They will be inspected along site the weekly cleaniness checks. Fines relative to income are applicable.  
 
 ## Healthcare
 ### Requirements
-- Healthcare shall be free for everyone
+- Healthcare, mental healthcare, dental care, and vision care shall be free for everyone
 - All medical workers shall be employees of the government
 - Everyone shall have one day (Sabbath) off a week to praise to the Lord
 - Blood lipid tests shall be free for those who want them
@@ -103,20 +103,21 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Families shall be encouraged
 - There shall be a notion of marriage but completely optional and without restrictions
-- Day care shall be provided free of charge
-- A single parent can claim it to be a full time job until the child goes to school
-- A person can sexually be with as many people as they wanted granted they notify their other mates
+- Day care shall be provided free of charge and state run
+- A single parent can claim it to be a full time job until puberty
+- A person can sexually be with as many people as they want granted they notify their other mates
 - A couple must take child rearing training before having a child
 - Failure to pass training shall lead to the child being taken away by the state
 - A person can have sex after they have passed sex education
 - A person can have sex after they have gone through puberty
 - Couples therapy shall be free for all
 - Pedophillia shall be illegal
-- Cloning, test tube babies and designer babies shall be illegal
+- Cloning, test tube babies, and designer babies shall be illegal
 - Prostitution shall be legal
+- Sex trafficking shall be illegal
 - Abortion shall be legal until the first trimester of the pregnancy ends
 - A person shall not be discriminated based on their sexual preference
-- Sex trafficking shall be illegal
+- A person cannot have a sex change until the age of 27 when the brain is fully developed
 
 ## Clothing
 ### Requirements
@@ -133,26 +134,31 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Transportation
 ### Requirements
-- The preferred method of transportation shall be bicycles or ebikes
-- All gas cars can be traded in for a electric car
+- The preferred method of transportation shall be bicycles or electric bikes
+- All electric bikes must be peddle assist
+- All gas cars can be traded in for a state sponsored electric car
 - All public transportation shall be free
 - Ride-share shall be free through self autonomous driving
 - There shall be no registration fees or smog check fees
 - Cars shall smog check once every 6 months to strict guidelines
 - There shall be noise ordinances on cars and motorcycles
 - Freeways and congested streets shall be expanded by way of eminent domain
-- Phones shall be turned off except to make an emergency phone call or using voice control
+- Phones shall be turned off except to make an emergency phone call or using voice control while driving
 - Wires shall be underground to facilitate flying cars
+- New gas vehicles shall no longer be sold
+- Oil is controlled by the state
+- The state sets the price for oil and gas
 
 ## Immigration
 ### Requirements
-- People shall be free to move about worldwide as they please
+- People shall be free to move about worldwide as they please granted they have assigned housing or a tourist/business visa
 
 ## Education
 ### Requirements
 - All people shall have free education
-- Children will be homeschooled using a chatbot (LLM or better)
-- Schools shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
+- Children will be homeschooled by parents, tutors, internet resources, or an AI chatbot
+- Colleges shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
+- Capacity of each college is set by the state
 - Selection process to schools shall be done in a lottery system based on the tier the student is in
 - Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
 - Being a full time student shall get paid as full time employee
