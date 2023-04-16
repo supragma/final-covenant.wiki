@@ -250,6 +250,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Everyone shall spend one minute of their day counting their blessings
 - Groups, clubs, non-profits, and organizations shall use SuPragma software
 - Individuals shall live by the Platinum Rule (Do unto others as they would want done onto themselves)
+- There shall be no cruelty towards people, animals or aliens 
 
 ## Government
 ### Requirements
