@@ -118,6 +118,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Abortion shall be legal until the first trimester of the pregnancy ends
 - A person shall not be discriminated based on their sexual preference
 - A person cannot have a sex change until the age of 27 when the brain is fully developed
+- Adultery will result in fines and possible jail time 
 
 ## Clothing
 ### Requirements
