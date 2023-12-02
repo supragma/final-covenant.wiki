@@ -37,6 +37,7 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - All recreational drugs shall be organic and require doctor prescription
 - Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves
 - Pharmaceuticals shall be state run and publicly funded
+- Being intoxicated in public from any kind of drug will result in jail-time
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
@@ -86,7 +87,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person can have sex after they have passed sex education and after they have gone through puberty
 - Having sex with someone who has not passed sex education will results in fines and jail-time
 - Couples therapy shall be free for all
-- Pedophillia is highly illegal
+- Pedophilia is highly illegal
 - Cloning, test tube babies, and designer babies shall be illegal
 - Prostitution shall be legal and regulated
 - Sex trafficking is highly illegal
@@ -98,71 +99,85 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Clothing
 ### Requirements
 - Laundry is state run
+- Vouchers will be given for used clothes purchases and detergent
 
 ## Taxes
 ### Requirements
-- Taxes shall be prorated based on income
-- All income shall be taxed at the same rate regardless of where it came from
-- The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD
-- There shall be no loopholes to avoid taxes for corporations
-- Corporations shall pay a prorated tax on all profits
-- Inheritance shall be taxed as normal income
+- Taxes shall be prorated based on income.
+- All income shall be taxed at the same rate regardless of where it came from.
+- The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD (in 1983 AD).
+- There shall be no loopholes to avoid taxes for corporations.
+- Corporations may only save a maximum of 10% of their profits for an emergency fund.
+- Corporations must deploy either through reinvestment or payout of dividends a minimum of 90% of profits.
+- Corporations shall pay a prorated tax on all profits.
+- Business owners may reinvest all or a portion of the income of selling a business within 90 days without taxation.
+- The government shall hold the money in escrow of a liquidation to ensure reinvestment takes place and will pay out as income with taxes deducted if not reinvested.
+- Inheritance or loans from parents shall be taxed as normal income.
+- Tax code will be written in programming code.
+- There shall be a bug bounty for identifying unknown loopholes.
+- If a loophole is found, reported, and not closed within 30 days you may exploit it.
+- Exploiting a loophole without reporting it can result in fines and jail-time.
 
 ## Transportation
 ### Requirements
-- The preferred method of transportation shall be bicycles or electric bikes
-- All electric bikes must be peddle assist
-- All gas cars can be traded in for a state sponsored electric car
-- All public transportation shall be free
-- Ride-share shall be free through self autonomous driving
-- There shall be no registration fees or smog check fees
-- Cars shall smog check once every 6 months to strict guidelines
-- There shall be noise ordinances on cars and motorcycles
-- Freeways and congested streets shall be expanded by way of eminent domain
-- Phones shall be turned off except to make an emergency phone call or using voice control while driving
-- Wires shall be underground to facilitate flying cars
-- New gas vehicles shall no longer be sold
-- Oil is controlled by the state
-- The state sets the price for oil and gas
+- The preferred method of transportation shall be bicycles or electric bikes.
+- All electric bikes must be peddle assist.
+- All gas cars can be traded in for a state sponsored electric car.
+- All public transportation shall be free.
+- Freeways or motorways shall not have a speed limits.
+- Ride-share shall be free through self autonomous driving taxis.
+- There shall be no registration fees or smog check fees.
+- Cars shall smog check once every 6 months to strict guidelines.
+- Cars parked on the street must be operational.
+- Parking signs cannot have more than 3 rules.
+- Street parking shall be free.
+- There shall be noise ordinances on cars, trucks, and motorcycles.
+- Freeways and congested streets shall be expanded by way of eminent domain.
+- Phones shall be turned off except to make an emergency phone call or using voice control while driving.
+- Wires shall be underground to facilitate flying cars.
+- New gas vehicles shall no longer be sold.
+- Oil is controlled by the government.
+- The state sets the price for oil and gas.
 
 ## Immigration
 ### Requirements
-- People shall be free to move about worldwide as they please granted they have assigned housing or a tourist/business visa
+- People shall be free to move about worldwide as they please granted they have assigned housing or a tourist/business visa.
 
 ## Education
 ### Requirements
-- All people shall have free education
-- Children will be homeschooled by parents, tutors, internet resources, or an AI chatbot
-- Colleges shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school
-- Capacity of each college is set by the state
-- Selection process to schools shall be done in a lottery system based on the tier the student is in
-- Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person
-- Being a full time student shall get paid as full time employee
-- A person shall work at least two years after each college degree
-- There shall be no caste system but only based on merit and good deeds accomplished
-- There shall be different tracks of learning depending on the strengths of the child
-- The Bible will be required reading
-- This document will be required reading
+- All people shall have free education.
+- Children will be homeschooled by parents, tutors, internet resources, or an AI chatbot.
+- Colleges shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school.
+- Capacity of each college is set by the state.
+- Professors and university staff shall be government employees.
+- Selection process to schools shall be done in a lottery system based on the tier the student is in.
+- Any student can take the online equivalent and earn an equal degree compared to someone who went to school in person.
+- A person shall work at least two years after each college degree.
+- There shall be no caste system but only based on merit and good deeds accomplished.
+- There shall be different tracks of learning depending on the strengths of the individual.
+- This document will be required reading.
 
 ## Commerce
 ### Requirements
-- All land is state owned
-- Commercial real estate may be rented by companies and individuals at a fair rate
-- Black people 25% or more shall get reparations (25% state sponsored contribution)
-- Mexican people 25% or more shall get reparations (10% state sponsored contribution)
-- Native American people 25% or more shall get reparations (15% state sponsored contributions)
-- All things not given for free through the state shall be allowed under a capitalistic system
-- Money shall be tracked through a blockchain
-- Day trading and options trading shall be forbidden
-- Short selling shall be legal
-- If Raj does not understand the financial instrument then it shall be forbidden
-- Currency shall be known as GBucks
-- The minimum wage shall be determined once a year for full time workers
-- Contractors shall have no minimum wage
-- Companies that own a monopoly on a given vertical of business shall be nationalized and converted to Supgrama businesses
-- There shall be no public or private institutions which offer credit
-- Unused land shall be requisitioned
-- Gambling shall be legal and state operated
+- All land is state owned.
+- Commercial real estate may be rented by companies and individuals at a fair rate.
+- People of African decent of 25% or more shall get reparations (25% state sponsored contribution)
+- People of Mexican decent of 25% or more shall get reparations (10% state sponsored contribution)
+- People of Native American decent of 25% or more shall get reparations (25% state sponsored contributions)
+- All things not given for free through the state shall be allowed under a capitalistic system.
+- You may not raise prices more than inflation.
+- Money shall be tracked through a blockchain ledger.
+- Day trading and options trading shall be forbidden.
+- A minimum of one day must pass before selling stock or equities.
+- Short selling shall be legal.
+- If the philosopher king does not understand the financial instrument then it shall be forbidden.
+- Currency shall be known as Paxa.
+- The minimum wage shall be determined once a year for full time employees however not applicable for Supgragma businesses.
+- Contractors shall have no minimum wage.
+- Companies that own a monopoly on a given vertical of business shall be nationalized and converted to Supgrama businesses.
+- There shall be no public or private institutions which offer credit or debt.
+- Unused land shall be requisitioned.
+- Gambling shall be legal and state operated.
 - Capital investments shall be allocated by the nation for large and small endeavors and the state shall own a portion of the company
 - Open ended initiatives shall be able to get funding through the government for a portion of the company
 - Venture capital firms shall be regulated with standardized founder friendly terms and conditions
