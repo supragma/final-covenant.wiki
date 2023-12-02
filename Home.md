@@ -1,4 +1,4 @@
-> "Wait till you see the movie."
+> "Wait till you see the series."
 >
 > --Raj
 
@@ -7,94 +7,65 @@ Welcome to the final-covenant wiki!
 This document describes a world wide government which is optimized for people by Raj.
 
 # Preface
-The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meet. Moreover, the systems are not optimizing laws for the embetterment of the environment. Rather we lay waste to the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. The ten commandments shall still be in effect.
+The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meet. Moreover, the systems are not optimizing laws for the betterment of the environment. Rather we lay waste to the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. 
 
-## Ten Commandments
-- You shall have no other gods before me
-- You shall not make for yourself an idol or any likeness of what is in heaven above or on the earth beneath or in the water under the earth; you shall not bow down to them or serve them
-- You shall not take the name of the Lord your God in vain, for the Lord will not hold him guiltless who takes His name in vain
-- Remember the Sabbath day, to keep it holy. Six days you shall labor and do all your work, but the seventh day is a Sabbath to the Lord your God.
-- Honor your father and your mother, that your days may be prolonged in the land which the Lord your God gives you
-- You shall not murder
-- You shall not commit adultery
-- You shall not steal
-- You shall not give false testimony against your neighbor
-- You shall not covet your neighbor's house; you shall not covet your neighbor's wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that belongs to your neighbor
+## 7 Guiding Principles
+- You shall not harm others
+- You shall respect other's rights and freedoms
+- You shall promote the common good
+- You shall be honest and not bear false witness
+- You shall honor your family
+- You shall follow the laws
+- You shall fulfill your obligations
 
 ## Elections
-Leaders shall be voted into office for lower levels of office but the overall government is a benevolent dictatorship. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicies. Elections will be held for local governments. The main leader will be elected by God and the main leader shall appoint leaders for each continent.
+Leaders shall be voted into office for lower levels of office but the overall government is a philosopher king. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicles. Elections will be held for local governments. The main leader will be elected by the philosopher king and the main leader shall appoint leaders for each continent.
 ### Requirements
 - [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously
-- Election voters shall have one vote unique via their DNA
+- Election voters shall have one vote unique via their DNA (not accounting for twins)
 - There shall be no term limits
 
 ## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
-- All food for human, farm animals, and pets shall be organic
-- All food shall be non-GMO (Genetically Modified Organism)
-- Bleach shall be forbidden in food such as bread
-- Food staples shall be freely available for all in all supermarkets and grocery stores
-- Non food staples which has a lower consumption (rate to be determined) shall cost money (an example is truffles)
-- Restaurants shall get their food for free but buying it at a restaurant shall not be free
-- All juices shall be cold pressed and organic
+- All food and drink for human, farm animals, and pets shall be organic and Non-GMO
+- Food staples shall be available for all in all supermarkets and grocery stores with vouchers
+- Restaurants cannot redeem food vouchers
 - There shall be no taxes on food staples
 - There shall be no limits on drugs although they must be prescribed by a doctor
 - If possible people shall grow their own food
-- All drugs shall be organic (example: OG Kush and pure cocaine)
-- Consumption of any food or drug is legal given a parent is present and approves
-- Fake meat shall be illegal
-- Meat shall optionally be grown in labs
+- All recreational drugs shall be organic and require doctor prescription
+- Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves
 - Pharmaceuticals shall be state run and publicly funded
-
-### God's creations that are kosher
-- Cows
-- Birds
-- Most things from the ocean
-- Lamb
-- Snake
-- Pigs and hogs
-- Rabbit
-- Insects
-
-### Forbidden animals 
-- Dogs and cats
-- Monkeys and apes
-- Horses and camels
-- Dolphins, sharks, and whales
-- Seahorses, cuddlefish, octopus, eel, and squid
-- Rhinos
-- Elephants
-- Bears
-- Manatees
-- Tigers and Lions
-- Bats
-- Humans and aliens
-- Crows, hawks, and eagles
-- No only meat eaters
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
 ### Requirements
-- Each person shall receive 1000 sq feet of land to live in
-- If a home's capacity is greater than the number of people on the land then others may live there to meet the quota
-- When a family moves from a residence a lottery shall take place for the new tenants
-- The new family which shall move in shall meet the square footage requirement
-- There shall be no taxes on land
+- Each person shall receive a minimum of 300 sq meters of land to live in
+- If a home's capacity is greater than the number of people on the land then others may assigned to live there
+- There shall be different tiers of housing assigned based on contributions to society (mixture of taxes paid, letters of recommendation, societal contributions)
+- When a family moves from a residence a lottery shall take place for the new tenants. 
+- It is possible a family may be downsized or upsized for their living assignment if a member arrives (new birth or marriage) or leaves (childless divorce or child moving out with approved relocation)
+- Housing is guaranteed for up to 3 years at any location with exceptions for law breakers
+- The new family which shall move in shall meet the square footage requirement where each member entities them to 300 sq. meters per member.
+- There shall be no taxes on land, no rent, or leases on residential housing
 - A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government
-- Weekly cleaniness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied relative to income (with a minimum for those without income). Drawers and closets will not be checked for privacy.
-- Yards and gardens shall be maintained. They will be inspected along site the weekly cleaniness checks. Fines relative to income are applicable.  
+- Weekly cleanliness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied. Drawers and closets will not be checked for privacy. Eviction and downgrades of living arrangement is also possible.
+- Yards and gardens shall be maintained. They will be inspected along site the weekly cleanliness checks. 
+- Fines are relative to income (with a minimum for those without income).
+- Approved requests to move to a new location outside your state will reset your tier of housing to the lowest tier
 
 ## Healthcare
 ### Requirements
-- Healthcare, mental healthcare, dental care, and vision care shall be free for everyone
-- All medical workers shall be employees of the government
-- Everyone shall have one day (Sabbath) off a week to praise to the Lord
-- Blood lipid tests shall be free for those who want them
+- Healthcare, mental healthcare, dental care, and vision care shall be free for everyone.
+- All medical workers shall be employees of the government.
+- State mandated two days off for employees a week.
+- Blood tests and DNA testing shall be free for those who want them.
 
 ## Environment
 ### Requirements
 - Everyone shall do their part not to taint the earth
+- Government will invest in green technology to minimize human negative impact on the environment
 - All issues shall be addressed through either manual effort or technology
 - Mosquitoes, ticks, and fleas shall be eradicated
 - High powered lights that are unnecessary will be banned (Example: Luxor casino)
@@ -103,22 +74,26 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Families shall be encouraged
 - There shall be a notion of marriage but completely optional and without restrictions
+- The government shall know the parent of each child
+- Family members shall be colocated near each other during housing placement
+- Fathers and mothers must live with their prepubescent children, this expands to multiple partners of children
+- Families must merge when united through the birth of a child  
 - Day care shall be provided free of charge and state run
-- A single parent can claim it to be a full time job until puberty
+- One parent can claim parenthood to be a full time job until puberty
 - A person can sexually be with as many people as they want granted they notify their other mates
-- A couple must take child rearing training before having a child
+- A couple must take child rearing training upon learning that they are having a child
 - Failure to pass training shall lead to the child being taken away by the state
-- A person can have sex after they have passed sex education
-- A person can have sex after they have gone through puberty
+- A person can have sex after they have passed sex education and after they have gone through puberty
+- Having sex with someone who has not passed sex education will results in fines and jail-time
 - Couples therapy shall be free for all
-- Pedophillia shall be illegal
+- Pedophillia is highly illegal
 - Cloning, test tube babies, and designer babies shall be illegal
-- Prostitution shall be legal
-- Sex trafficking shall be illegal
+- Prostitution shall be legal and regulated
+- Sex trafficking is highly illegal
 - Abortion shall be legal until the first trimester of the pregnancy ends
 - A person shall not be discriminated based on their sexual preference
 - A person cannot have a sex change until the age of 27 when the brain is fully developed
-- Adultery will result in fines and possible jail time 
+- Adultery will result in fines and jail-time 
 
 ## Clothing
 ### Requirements
@@ -184,8 +159,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Currency shall be known as GBucks
 - The minimum wage shall be determined once a year for full time workers
 - Contractors shall have no minimum wage
-- Companies that own a monopoly on a given vertical of business shall be nationalized (Google, Tesla, etc.)
-- Jubilee of debt shall happen after 7 to 30 years depending on the size of the debt
+- Companies that own a monopoly on a given vertical of business shall be nationalized and converted to Supgrama businesses
 - There shall be no public or private institutions which offer credit
 - Unused land shall be requisitioned
 - Gambling shall be legal and state operated
@@ -195,7 +169,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Grunt work shall be automated
 - There shall be 2% inflation to encourage investment
 - Minimum wage shall increase with inflation
-- All corporations shall use SuPragma software
+- Corporations may use SuPragma software to operate
 - Corporations shall be allocated carbon credits based on their headcount
 - Carbon credit shall neither be bought or sold
 - Billboards shall be illegal
