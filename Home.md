@@ -4,10 +4,10 @@
 
 Welcome to the final-covenant wiki!
 
-This document describes a world wide government which is optimized for people by Raj.
+This document describes a world wide government which is optimized for people.
 
 # Preface
-The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meet. Moreover, the systems are not optimizing laws for the betterment of the environment. Rather we lay waste to the earth and leave it barren. This document is a constitution describing the laws of a final covenant, overriding all previous covenants handed down by the Lord. 
+The governments of old, with a capitalistic system, leaves the poor behind and has them struggling to make ends meet. Moreover, the systems are not optimizing laws for the betterment of the environment. Rather we lay waste to the earth and leave it barren. This document is a constitution describing the laws of a final covenant. Rules are subject to change by the Philosopher King. 
 
 ## 7 Guiding Principles
 - You shall not harm others
@@ -60,7 +60,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Healthcare, mental healthcare, dental care, and vision care shall be free for everyone.
 - All medical workers shall be employees of the government.
-- State mandated two days off for employees a week.
+- State mandated three days off for employees a week.
 - Blood tests and DNA testing shall be free for those who want them.
 
 ## Environment
@@ -178,97 +178,96 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no public or private institutions which offer credit or debt.
 - Unused land shall be requisitioned.
 - Gambling shall be legal and state operated.
-- Capital investments shall be allocated by the nation for large and small endeavors and the state shall own a portion of the company
-- Open ended initiatives shall be able to get funding through the government for a portion of the company
-- Venture capital firms shall be regulated with standardized founder friendly terms and conditions
-- Grunt work shall be automated
-- There shall be 2% inflation to encourage investment
-- Minimum wage shall increase with inflation
-- Corporations may use SuPragma software to operate
-- Corporations shall be allocated carbon credits based on their headcount
-- Carbon credit shall neither be bought or sold
-- Billboards shall be illegal
+- Capital investments shall be allocated by the nation for large and small endeavors and the state shall own a portion of the company.
+- Open ended initiatives shall be able to get funding through the government for a portion of the company.
+- Venture capital firms shall be regulated with standardized founder friendly terms and conditions.
+- Grunt work shall be automated.
+- There shall be 2% inflation to encourage investment.
+- Minimum wage shall increase with inflation.
+- Corporations may use SuPragma software to operate.
+- Corporations shall be allocated carbon credits based on their headcount.
+- Carbon credit shall neither be bought or sold.
+- Billboards shall be illegal.
 
 ## War
 ### Requirements
-- All war shall be forbidden
-- All arguments which cannot be peacefully resolved shall go to an arbitrator
-- Each side will flip to fight for the other where the greater of the deals shall be taken
-- Guns shall be forbidden except for single shot rifles and hand guns for hunting
-- Police shall carry no weapons
-- Nuclear weapons shall be prohibited and banned
-- All existing weapons are to be destroyed (minus single shot rifles and antiques)
+- All war shall be forbidden.
+- All arguments which cannot be peacefully resolved shall go to an arbitrator.
+- Each side will flip to fight for the other where the greater of the deals shall be taken.
+- Guns shall be forbidden except for single shot rifles and hand guns for hunting.
+- Police shall carry no weapons.
+- Nuclear weapons shall be prohibited and banned.
+- All existing weapons are to be destroyed (minus single shot rifles, hand guns, and antiques).
 
 ## Justice
 ### Requirements
-- The justice system shall reflect that of the US based system of checks and balances
-- Prisons shall be rated by recinderation rates and publicly funded (See Champ-Dollon Prison from Switzerland)
+- The justice system shall reflect that of the US based system of checks and balances.
+- Prisons shall be rated by recidivism rates and publicly funded (See Champ-Dollon Prison from Switzerland).
 
 ## Data and Media
 ### Requirements
-- Data on individuals shall never be sold
-- Data collection shall require opt-in
-- Cookies shall be allowed only to the domain that placed them
-- All source code shall be [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html)
-- All digital content shall be free and public domain after 10 years time
+- Data on individuals shall never be sold.
+- Data collection shall require opt-in (implicit when signing up for a service).
+- Cookies shall be allowed only to the domain that placed them.
+- All source code shall be [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html).
+- All digital content shall be free and public domain after 10 years time.
 - All encryption shall use homomorphic encryption (quantum computing proof)
-- There shall be no patents on software
-- Public facial recognition shall be banned in public settings
-- If a domain is not used within a year it shall be put up for auction or lost
-- All main stream media shall be fact checked government officials before being released to the public
-- Internet shall be paid for by the government
-- All people shall be issued a basic phone, tablet, and laptop
+- There shall be no patents on software.
+- Public facial recognition shall be banned in public settings.
+- If a domain is not used within a year it shall be put up for auction or lost.
+- All main stream media shall be fact checked government officials before being released to the public.
+- Incorrect reporting require twice the amount of reporting for the correction with the same placement.
+- All corrections/take down requests, and their explanations will be posted on a public website.
+- Internet shall be paid for by the government.
+- All people shall be issued a basic phone, tablet, VR headset, and laptop.
+- Basic services applications will be provided on said devices.
 
 ## Legal
 ### Requirements
-- The punishment shall fit the crime, no more, no less
-- There shall be no cruel and unusual punishment
+- The punishment shall fit the crime, no more, no less.
+- There shall be no cruel and unusual punishment.
 
 ## Water and Power
 ### Requirements
-- Water shall be free up to a given limit designated by local governments
-- Power shall be free up to a given limit designated by local governments until a source of unlimited power is implemented
-- Nuclear power shall be allowed until a better source comes along
-- Solar power shall be the default type of power
-- All wires shall be underground
+- Water shall be free up to a given limit designated by local governments based on headcount.
+- Power shall be free up to a given limit designated by local governments based on headcount until a source of unlimited power is implemented.
+- Nuclear power shall be allowed until a better source comes along.
+- Solar power shall be the default type of power until better options come along.
+- All wires shall be underground.
 
 ## Individuals and Groups
 ### Requirements
-- There shall be no organized religion
-- Daily prayer shall be required of every citizen (See Jesus's daily prayer)
-- Prayer shall be encouraged
-- Everyone shall spend one minute of their day counting their blessings
-- Groups, clubs, non-profits, and organizations shall use SuPragma software
-- Individuals shall live by the Platinum Rule (Do unto others as they would want done onto themselves)
-- There shall be no cruelty towards people, animals or aliens 
+- Groups, clubs, and organizations may use SuPragma software.
+- There shall be no cruelty towards people, animals, or aliens.
+- Non-profits shall no longer exist.
 
 ## Government
 ### Requirements
-- The government will be based on a democracy but the benevolent dictator shall have veto power
-- Every person shall get one vote using their DNA as their unique signature
-- Identical twins or higher shall be registered to allow multiple votes given their DNA is the same
-- People shall be able to self identify their own provinces based on culture
-- There shall be local, regional, federal, and worldwide laws
-- Laws shall be no longer than 1000 words for simplicity sake and focused as to not stray from the main issue
-- Laws shall be written in simple terms anyone can understand
-- Laws shall be reset every 25 years (one generation)
-- [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal
-- Budgets shall always be balanced
-- All elections and political campaigns shall be funded by the government and government only
-- Communes shall be encouraged
-- Each country shall have a representative who gets the number of votes of the population of their country
+- The government will be based on a democracy but the philosopher king and the regional appointed kings shall have veto power.
+- Every person shall get one vote using their DNA as their unique signature.
+- Identical twins or higher shall be registered to allow multiple votes given their DNA is the same.
+- People shall be able to self identify their own provinces based on culture.
+- There shall be local, regional, federal, and worldwide laws. This document details the worldwide laws which cannot be overwritten.
+- Laws shall be no longer than 1000 words for simplicity sake and focused as to not stray from the main issue.
+- Laws shall be written in simple terms anyone can understand.
+- Laws shall be reset every 25 years (one generation).
+- [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal.
+- Budgets shall always be balanced allowing for a 10% emergency fund.
+- All elections and political campaigns shall be funded by the government and government only. You may not use your own money to fund a campaign.
+- Communes shall be encouraged.
+- Each country shall have a representative who gets the number of votes of the population of their country.
 
 ## Rights
 Human have inalienable rights.
 ### Requirements
-- Universal rights from the [UN](https://www.un.org/en/universal-declaration-human-rights/)
-- Freedom of the press
-- Freedom of speech
-- Access to internet
-- Access to books
-- Right to remain silent
-- Freedom of assembly
-- Freedom to petition the government
+- Universal rights from the [UN](https://www.un.org/en/universal-declaration-human-rights/).
+- Freedom of the press.
+- Freedom of speech (no inciting violence).
+- Access to internet.
+- Access to books.
+- Right to remain silent.
+- Freedom of assembly.
+- Freedom to petition the government.
 
 ## Principles
 People will live by principles in the new world. The following are in order.
@@ -279,7 +278,7 @@ People will live by principles in the new world. The following are in order.
 - Justice
 - Integrity
 - Honesty
-- Wit (humour) and Joy
+- Wit (humor) and Joy
 - Honor
 - Loyalty
 - Modesty
