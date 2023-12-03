@@ -1,7 +1,3 @@
-> "Wait till you see the series."
->
-> --Raj
-
 Welcome to the final-covenant wiki!
 
 This document describes a world wide government which is optimized for people.
