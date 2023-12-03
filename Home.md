@@ -28,33 +28,40 @@ Leaders shall be voted into office for lower levels of office but the overall go
 ## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
-- All food and drink for human, farm animals, and pets shall be organic and Non-GMO
-- Food staples shall be available for all in all supermarkets and grocery stores with vouchers
-- Restaurants cannot redeem food vouchers
-- There shall be no taxes on food staples
-- There shall be no limits on drugs although they must be prescribed by a doctor
-- If possible people shall grow their own food
-- All recreational drugs shall be organic and require doctor prescription
-- Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves
-- Pharmaceuticals shall be state run and publicly funded
-- Being intoxicated in public from any kind of drug will result in jail-time
+- All food and drink for human, farm animals, and pets shall be organic and Non-GMO.
+- Food staples shall be available for all in all supermarkets and grocery stores with vouchers.
+- Restaurants cannot redeem food vouchers.
+- There shall be no taxes on food staples.
+- There shall be no limits on drugs although they must be prescribed by a doctor.
+- If possible people shall grow their own food.
+- All recreational drugs shall be organic and require doctor prescription.
+- Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves.
+- Pharmaceuticals shall be state run and publicly funded.
+- Being intoxicated in public from any kind of drug will result in jail-time.
+- Any addictive substance/drug or activity may not be advertised (includes but not limited to: drugs, caffeine, alcohol, tobacco, social media, gambling, sex work).
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
 ### Requirements
 - Each person shall receive a minimum of 300 sq meters of land to live in
 - If a home's capacity is greater than the number of people on the land then others may assigned to live there
-- There shall be different tiers of housing assigned based on contributions to society (mixture of taxes paid, letters of recommendation, societal contributions)
-- When a family moves from a residence a lottery shall take place for the new tenants. 
+- There shall be different tiers of housing assigned based on contributions to society (mixture of taxes paid, letters of recommendation, societal contributions, and job creation)
+- When a family moves away from a residence a lottery shall take place for the new tenants. 
 - It is possible a family may be downsized or upsized for their living assignment if a member arrives (new birth or marriage) or leaves (childless divorce or child moving out with approved relocation)
+- Upon finishing the first trimester of a pregnancy, a family will be given the option for a new location.
 - Housing is guaranteed for up to 3 years at any location with exceptions for law breakers
 - The new family which shall move in shall meet the square footage requirement where each member entities them to 300 sq. meters per member.
 - There shall be no taxes on land, no rent, or leases on residential housing
-- A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government
+- A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government in their local region.
 - Weekly cleanliness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied. Drawers and closets will not be checked for privacy. Eviction and downgrades of living arrangement is also possible.
 - Yards and gardens shall be maintained. They will be inspected along site the weekly cleanliness checks. 
 - Fines are relative to income (with a minimum for those without income).
-- Approved requests to move to a new location outside your state will reset your tier of housing to the lowest tier
+- Approved requests to move to a new location outside your state will reset your tier of housing to the lowest tier.
+- Groups of people can collectively apply to move to a location.
+- New homes will be made with fire resistant and termite resistant sustainable material.
+- Unapproved travel may result in deportation with a fair hearing.
+- Relocation of an existing family shall be within 40km radius.
+- Merging of families can result in being moved to either existing location of the two families within a 40km radius.
 
 ## Healthcare
 ### Requirements
@@ -73,33 +80,34 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Marriage, Sex, and Children
 ### Requirements
-- Families shall be encouraged
-- There shall be a notion of marriage but completely optional and without restrictions
-- The government shall know the parent of each child
-- Family members shall be colocated near each other during housing placement
-- Fathers and mothers must live with their prepubescent children, this expands to multiple partners of children
-- Families must merge when united through the birth of a child  
-- Day care shall be provided free of charge and state run
-- One parent can claim parenthood to be a full time job until puberty
-- A person can sexually be with as many people as they want granted they notify their other mates
-- A couple must take child rearing training upon learning that they are having a child
-- Failure to pass training shall lead to the child being taken away by the state
-- A person can have sex after they have passed sex education and after they have gone through puberty
-- Having sex with someone who has not passed sex education will results in fines and jail-time
-- Couples therapy shall be free for all
-- Pedophilia is highly illegal
-- Cloning, test tube babies, and designer babies shall be illegal
-- Prostitution shall be legal and regulated
-- Sex trafficking is highly illegal
-- Abortion shall be legal until the first trimester of the pregnancy ends
-- A person shall not be discriminated based on their sexual preference
-- A person cannot have a sex change until the age of 27 when the brain is fully developed
-- Adultery will result in fines and jail-time 
+- Families shall be encouraged.
+- There shall be a notion of marriage but completely optional and without restrictions.
+- The government shall know the parent of each child.
+- Family members shall be colocated near each other during housing placement.
+- Fathers and mothers must live with their prepubescent children, this expands to multiple partners of children.
+- Families must merge when united through the birth of a child.
+- Day care shall be provided free of charge and state run.
+- One parent can claim parenthood to be a full time job until puberty.
+- A person can sexually be with as many people as they want granted they notify their other mates.
+- A couple must take child rearing training upon learning that they are having a child.
+- Failure to pass training shall lead to the child being taken away by the state.
+- A person can have sex after they have passed sex education and after they have gone through puberty.
+- Having sex with someone who has not passed sex education will results in fines and jail-time.
+- Couples therapy shall be free for all.
+- Pedophilia is highly illegal.
+- Cloning, test tube babies, and designer babies shall be illegal.
+- Prostitution shall be legal and regulated.
+- Sex trafficking is highly illegal.
+- Abortion shall be legal until the first trimester of the pregnancy ends.
+- A person shall not be discriminated based on their sexual preference.
+- A person cannot have a sex change until the age of 27 when the brain is fully developed.
+- Adultery will result in fines and jail-time.
+- The mother or father will get voucher credits for each prepubescent child for necessities.
 
 ## Clothing
 ### Requirements
-- Laundry is state run
-- Vouchers will be given for used clothes purchases and detergent
+- Laundry is state run.
+- Vouchers will be given for used clothes purchases and detergent.
 
 ## Taxes
 ### Requirements
@@ -156,15 +164,18 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no caste system but only based on merit and good deeds accomplished.
 - There shall be different tracks of learning depending on the strengths of the individual.
 - This document will be required reading.
+- Existing schools will be repurposed for the community and as a location where children can play and socialize.
 
 ## Commerce
 ### Requirements
 - All land is state owned.
-- Commercial real estate may be rented by companies and individuals at a fair rate.
 - People of African decent of 25% or more shall get reparations (25% state sponsored contribution)
 - People of Mexican decent of 25% or more shall get reparations (10% state sponsored contribution)
 - People of Native American decent of 25% or more shall get reparations (25% state sponsored contributions)
 - All things not given for free through the state shall be allowed under a capitalistic system.
+- Commercial real estate may be rented by companies and individuals at a fair rate.
+- 10 year leases shall be available for commercial ventures with fair rates.
+- You shall not sublet.
 - You may not raise prices more than inflation.
 - Money shall be tracked through a blockchain ledger.
 - Day trading and options trading shall be forbidden.
@@ -188,6 +199,11 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Corporations shall be allocated carbon credits based on their headcount.
 - Carbon credit shall neither be bought or sold.
 - Billboards shall be illegal.
+- Crypto can be used but has no legal protection and will be monitored closely for wrong doing or tax evasion.
+- There is no legal recourse for collecting debts from personal loans.
+- Unused commercial real estate will be given to the local communities with self determination on how it is best used.
+- No illegal activities may be advertised.
+- Crypto may not be advertised.
 
 ## War
 ### Requirements
@@ -222,6 +238,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All people shall be issued a basic phone, tablet, VR headset, and laptop.
 - Basic services applications will be provided on said devices.
 
+## Measures
+### Requirements
+- The metric system shall be used worldwide.
+
 ## Legal
 ### Requirements
 - The punishment shall fit the crime, no more, no less.
@@ -241,6 +261,18 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be no cruelty towards people, animals, or aliens.
 - Non-profits shall no longer exist.
 
+## Companies
+### Requirements
+- Companies must disclose all conflicts of interest on a public facing website and must be linked on their main website.
+- Companies must provide reasonable accommodations for employees with disabilities.
+- Companies must protect their employees from harassment and bullying.
+- Chiefs and owners are not indemnified from illegal activities their companies engage in.
+- Companies must give employees up to 3 months family leave for family and medical reasons.
+- Companies cannot discriminate based on sex, race, national origin, age, sexual preference, disability or genetics.
+- Companies must provide a safe working space.
+- Companies must pay a minimum wage determined by their local government.
+- Companies must protect the privacy of the employees.
+
 ## Government
 ### Requirements
 - The government will be based on a democracy but the philosopher king and the regional appointed kings shall have veto power.
@@ -253,9 +285,12 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Laws shall be reset every 25 years (one generation).
 - [Pork Barrel](https://en.wikipedia.org/wiki/Pork_barrel) bills shall be illegal.
 - Budgets shall always be balanced allowing for a 10% emergency fund.
-- All elections and political campaigns shall be funded by the government and government only. You may not use your own money to fund a campaign.
+- All elections and political campaigns shall be funded by the government and government only.
+- You may not use your own money to fund a campaign.
 - Communes shall be encouraged.
-- Each country shall have a representative who gets the number of votes of the population of their country.
+- Each country shall the number of votes of the population of their country.
+- Votes cannot be delegated.
+- You shall not lobby the government for 10 years on behalf of an organization if you previously worked for the government.
 
 ## Rights
 Human have inalienable rights.
