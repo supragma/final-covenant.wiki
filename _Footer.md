@@ -1,1 +1,1 @@
-Visit http://upmortem.com to join the kingdom of God.
+Constructive feedback welcome!
