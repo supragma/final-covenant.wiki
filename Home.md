@@ -243,6 +243,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - The punishment shall fit the crime, no more, no less.
 - There shall be no cruel and unusual punishment.
+- See exceptions on Justice System Legal Exceptions page
 
 ## Water and Power
 ### Requirements
