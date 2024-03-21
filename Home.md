@@ -215,6 +215,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - The justice system shall reflect that of the US based system of checks and balances.
 - Prisons shall be rated by recidivism rates and publicly funded (See Champ-Dollon Prison from Switzerland).
+- [See exceptions](Justice System Legal Exceptions)
 
 ## Data and Media
 ### Requirements
