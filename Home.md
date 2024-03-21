@@ -243,7 +243,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - The punishment shall fit the crime, no more, no less.
 - There shall be no cruel and unusual punishment.
-- See exceptions on Justice System Legal Exceptions page
+- [See exceptions](https://github.com/supragma/final-covenant/wiki/Justice-System-Legal-Exceptions)
 
 ## Water and Power
 ### Requirements
