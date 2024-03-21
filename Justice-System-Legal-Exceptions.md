@@ -18,9 +18,9 @@ As soon as a defandant passes the pro se test while in jail they will be allowed
 
 Public defenders only. Everyone is on the same footing regardless how much they make. Public defenders are randomly assigned.
 
-Public defenders will get no more than 7 cases assigned to them, and 8 in extream cases where someone is in vacation or there have been a mass increase in possible crime. If public defenders consistently have 8 clients for a span of 6 months then an additional public defender must be hired within one month.
+Public defenders will get no more than 7 cases assigned to them, and 8 in extreme cases where someone is in vacation or there have been a mass increase in possible crime. If public defenders consistently have 8 clients for a span of 6 months then an additional public defender must be hired within one month.
 
-Public defenders must be available to respond to any inquiries within 24 hours. They may choose a day where they do not respond but must let the defendant know which day upon assignment. Any vacations must also be revealed to defandants and a substitute must be assigned. The defandant can choose to keep the substitute when the orginal public defender returns or go back to the orginal. Failure to be responsive will result in disciplinary action. Upon 3 failures to be responsive a new public defender can be assigned upon request (this cannot be denied). If this happens with 3 different public defenders than an investigation must take place of the public defender office which can result in disciplinary action. Each offense will be published on the record of the public defender. After a year of no offenses they will be purged.
+Public defenders must be available to respond to any inquiries within 24 hours. They may choose a day where they do not respond but must let the defendant know which day upon assignment. Any vacations must also be revealed to defandants and a substitute must be assigned. The defandant can choose to keep the substitute when the original public defender returns or go back to the original. Failure to be responsive will result in disciplinary action. Upon 3 failures to be responsive a new public defender can be assigned upon request (this cannot be denied). If this happens with 3 different public defenders than an investigation must take place of the public defender office which can result in disciplinary action. Each offense will be published on the record of the public defender. After a year of no offenses they will be purged.
 
 Defendants can make the case to pick a different public defender based on this information which must be available to the defandant in jail. The win/loss record must also be available of each public defender, district attorney, and rulings of each judge.
 
@@ -46,7 +46,7 @@ Food shall be organic and healthy but bland. No spices. People in custody may be
 
 No commisary in jail or prison.
 
-Unlimited free calls and video calls in jail. AI will make sure these calls are appropriate otherwise drop the call and lock out the person in custody for an hour and double each time an offense ocurs.  Ability to text only the public defender or attorney. 3 calls a week in prison.
+Unlimited free calls and video calls in jail. AI will make sure these calls are appropriate otherwise drop the call and lock out the person in custody for an hour and double each time an offense occurs.  Ability to text only the public defender or attorney. 3 calls a week in prison.
 
 There shall be no tablets or electronic devices in prison.
 
@@ -56,7 +56,7 @@ Everyone shall have two hours of library time daily. Books stay in the library. 
 
 Everyone who is guilty must serve their sentence in prison and moved out of jail.
 
-Prisoners may enroll in online classes to acheive degrees. A large list of degrees are available and not limited to just a bachelor's. Masters and PhD programs must be available too. Prisoners can subit an application when enrollment happens. Schools must admit 1% of people who are in prison.
+Prisoners may enroll in online classes to achieve degrees. A large list of degrees are available and not limited to just a bachelor's. Masters and PhD programs must be available too. Prisoners can submit an application when enrollment happens. Schools must admit 1% of people who are in prison.
 
 Public defenders must appeal once a month for a previously convicted client. This can count as an 8th client temporarily. They may waive this if the public defender office approves it, however this cannot be done back to back months. Appeals and their results will also go on record but anonomized clients.
 
@@ -106,7 +106,7 @@ All officers whether on the street, jail, or prison, while on duty shall have th
 
 No overtime for police. Must hire appropriate number of officers. Same goes for fire men.
 
-If the competency of a defendant is questioned the doctor which is assigned will be random. The competency test must happen and documented before the next court date. If this does not happen in time it will default to being competent. If the defandant refuses the test then the default shall be incompetent. The compency test will be to see if they understand the charges and simple logical tests. Prosecutors must provide evidence that a defandant is possibly incompetent before questioning their compence. 
+If the competency of a defendant is questioned the doctor which is assigned will be random. The competency test must happen and documented before the next court date. If this does not happen in time it will default to being competent. If the defandant refuses the test then the default shall be incompetent. The compency test will be to see if they understand the charges and simple logical tests. Prosecutors must provide evidence that a defandant is possibly incompetent before questioning their competence. 
 
 Whistleblowers will get financial compensation depending on the level of fraud reported. They will get up to ten years salary at the position they were in. There are ten levels of fraud, each giving an additional year of compensation. They will be celerabted by the government for standing up for what is right and heralded as a hero on the news (they can opt out if they choose).
 
@@ -118,7 +118,7 @@ The writ of habeas corpus may never be suspended.
 
 All appeals which are granted will go on the record of the previous judges and DAs.
 
-Higher level courts will have the defendant, PD, judge and DA anonymized to prevent bias. The higher level judge must reveal any and all conflicts of interest and if they know of the case previously. If a conflict of interest or the judge failed to disclose knowledge about the case is found after the fact, the judge must be tried by the supreme court with a maximum sentence of 1 year and a minimum of 1 month. 
+Higher level courts will have the defendant, PD, judge and DA anonomized to prevent bias. The higher level judge must reveal any and all conflicts of interest and if they know of the case previously. If a conflict of interest or the judge failed to disclose knowledge about the case is found after the fact, the judge must be tried by the supreme court with a maximum sentence of 1 year and a minimum of 1 month. 
 
 Submitted forms must be done online and written to a blockchain ledger.
 
@@ -138,7 +138,7 @@ All state organizations must be tax payer funded. No sponsorships or raising mon
 
 Parents are liable of children that are pre-pubesant. They may be punished for the crimes committed by their children. Parents must show what they did to mitigate any crimes committed by their children. Post pubescent adults are all tried as adults. 
 
-You cannot force a post pubescent adult to attend school. Pre-pubescent children are required to school and must have a parental note if out and about during normal school hours (7am to 3pm). Adult under the age of 27 are offered daily therapy (a minimum of 1 hour a day which is extended at the discretion of the therapist, Monday through Friday but can be extended to additional days at the discretion of the therapist) when incarcerated. A majority of the therapy must happen in person. Therapist reports can be sent to the judge and the DA. By default, there is no client-therapist confidentially for court appointed therapist and inmates. Sessions may be recorded for quality assurance however an inmate may request to go off the record for confidenciality. Court appointed therapist are randomly selected. All violations of pubescent children are sealed. Adults under 27 at the time of the crime have their record expunged 1 year after serving the punishment for misdemeanors and 3 years for felonies (less strict than the 3/7 year expungement for older adults).
+You cannot force a post pubescent adult to attend school. Pre-pubescent children are required to school and must have a parental note if out and about during normal school hours (7am to 3pm). Adult under the age of 27 are offered daily therapy (a minimum of 1 hour a day which is extended at the discretion of the therapist, Monday through Friday but can be extended to additional days at the discretion of the therapist) when incarcerated. A majority of the therapy must happen in person. Therapist reports can be sent to the judge and the DA. By default, there is no client-therapist confidentially for court appointed therapist and inmates. Sessions may be recorded for quality assurance however an inmate may request to go off the record for confidentiality. Court appointed therapist are randomly selected. All violations of pubescent children are sealed. Adults under 27 at the time of the crime have their record expunged 1 year after serving the punishment for misdemeanors and 3 years for felonies (less strict than the 3/7 year expungement for older adults).
 
 AI is used on body camera footage to identify and flag any misdeeds of the police.
 
