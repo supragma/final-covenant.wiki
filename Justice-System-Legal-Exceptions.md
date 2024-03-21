@@ -1,5 +1,3 @@
-TODO: Formatting.
-
 We'll will use the US court system for justice with some exceptions. 
 
 Here are those exceptions:
