@@ -15,25 +15,27 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - You shall fulfill your obligations
 
 ## Elections
-Leaders shall be voted into office for lower levels of office but the overall government is a philosopher king. There shall be one leader for the entire world and sub-leaders for continents, regions and local muniplicles. Elections will be held for local governments. The main leader will be elected by the philosopher king and the main leader shall appoint leaders for each continent.
+Leaders shall be voted into office for lower levels of office but the overall government is a philosopher king. There shall be one leader for the entire world and sub-leaders for continents, regions/states and local municipalities. Elections will be held for state and local governments. The philosopher king shall appoint leaders for each continent and have discretion over all leadership positions. Continental leaders can remove a state or local leader however the philopher king may create a committee of seven members to investigate possible corruption if warranted. The findings shall be public record once completed. The philopher king may override the request if the case is not strong enough. The same applies for state leaders over local leaders where the continental leaders have discretion on appointment and investigation.
+
 ### Requirements
-- [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously
-- Election voters shall have one vote unique via their DNA (not accounting for twins)
-- There shall be no term limits
+- [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously.
+- Election voters shall have one vote unique via their DNA (not accounting for twins).
+- There shall be no term limits for elected officials.
 
 ## Food and Drugs
 Food is a requirement for all humans and animals. Under the final covenant food shall be readily available and fit for consumption.
 ### Requirements
 - All food and drink for human, farm animals, and pets shall be organic and Non-GMO.
+- Food staples shall be farmed and distributed by the state.
 - Food staples shall be available for all in all supermarkets and grocery stores with vouchers.
 - Restaurants cannot redeem food vouchers.
 - There shall be no taxes on food staples.
-- There shall be no limits on drugs although they must be prescribed by a doctor.
+- There shall be no limits on recreational drugs although they must be prescribed by a doctor (drugs are free, cannot be denied, and requires education and lectures for each prescription).
 - If possible people shall grow their own food.
-- All recreational drugs shall be organic and require doctor prescription.
-- Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves.
+- All recreational drugs shall be organic and created by the state.
+- Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves. Parents are criminally responsible for any harm endured by the child.
 - Pharmaceuticals shall be state run and publicly funded.
-- Being intoxicated in public from any kind of drug will result in jail-time.
+- Public intoxication from any kind of drug will result in jail-time.
 - Any addictive substance/drug or activity may not be advertised (includes but not limited to: fast foods, drugs, caffeine, alcohol, tobacco, social media, gambling, sex work).
 - Dietary restrictions are subject to local laws to adhere to local culture.
 
@@ -48,15 +50,14 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Upon finishing the first trimester of a pregnancy, a family will be given the option for a new location.
 - Housing is guaranteed for up to 3 years at any location.
 - The new family which shall move in shall meet the square footage requirement where each member entities them to 300 square meters per member.
-- There shall be no taxes on land, no rent, or leases on residential housing
-- A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government in their local region.
+- There shall be no taxes on land, no rent, or leases on residential housing.
 - Weekly cleanliness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied. Drawers and closets will not be checked for privacy. Eviction and downgrades of living arrangement is also possible.
 - Yards and gardens shall be maintained. They will be inspected along site the weekly cleanliness checks. 
 - Fines are relative to income (with a minimum for those without income).
 - Approved requests to move to a new location outside your state will reset your tier of housing to the lowest tier.
 - Groups of people can collectively apply to move to a location.
 - New homes will be made with fire resistant and termite resistant sustainable material.
-- Unapproved travel may result in deportation with a fair hearing.
+- Unapproved travel may result in deportation, possible jail time, and fines with a fair hearing.
 - Relocation of an existing family shall be within 40km radius.
 - Merging of families can result in being moved to either existing location of the two families within a 40km radius.
 
@@ -66,14 +67,17 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All medical workers shall be employees of the government.
 - State mandated three days off for employees a week.
 - Blood tests and DNA testing shall be free for those who want them.
+- Medical workers may not work more than 8 hours a day (with rare exceptions).
+- Local municipalities are judged by population health metrics.
+- Hospitals shall be staffed appropriately to meet peak load.
 
 ## Environment
 ### Requirements
-- Everyone shall do their part not to taint the earth
-- Government will invest in green technology to minimize human negative impact on the environment
-- All issues shall be addressed through either manual effort or technology
-- Mosquitoes, ticks, and fleas shall be eradicated
-- High powered lights that are unnecessary will be banned (Example: Luxor casino)
+- Everyone shall do their part not to taint the earth through community led environmental programs.
+- Government will invest in green technology to minimize human negative impact on the environment.
+- All issues shall be addressed through either manual effort or technology.
+- Mosquitoes, ticks, and fleas shall be eradicated.
+- High powered lights that are unnecessary will be banned (Example: Luxor casino).
 
 ## Marriage, Sex, and Children
 ### Requirements
@@ -88,14 +92,13 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - A person can sexually be with as many people as they want granted they notify their other mates.
 - A couple must take child rearing training upon learning that they are having a child.
 - Failure to pass training shall lead to the child being taken away by the state.
-- A person can have sex after they have passed sex education and after they have gone through puberty.
-- Having sex with someone who has not passed sex education will results in fines and jail-time.
+- A person can have sex after they have gone through puberty.
 - Couples therapy shall be free for all.
 - Pedophilia is highly illegal.
 - Cloning, test tube babies, and designer babies shall be illegal.
 - Prostitution shall be legal and regulated.
 - Sex trafficking is highly illegal.
-- Abortion shall be legal until the first trimester of the pregnancy ends.
+- Abortion shall be legal up to 3 months after pregnancy is discovered.
 - A person shall not be discriminated based on their sexual preference.
 - A person cannot have a sex change until the age of 27 when the brain is fully developed.
 - Adultery will result in fines and jail-time.
@@ -110,14 +113,15 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - Taxes shall be prorated based on income.
 - All income shall be taxed at the same rate regardless of where it came from.
-- The highest bracket shall be taxed at 95% for those making the equivalent of 1M USD (in 1983 AD).
+- The highest bracket shall be taxed at 95% for those making the equivalent of $1M USD (in 1983 AD).
 - There shall be no loopholes to avoid taxes for corporations.
 - Corporations may only save a maximum of 10% of their profits for an emergency fund.
 - Corporations must deploy either through reinvestment or payout of dividends a minimum of 90% of profits.
 - Corporations shall pay a prorated tax on all profits.
+- The highest tax bracket shall be taxed at 95% of companies making the equivalent of $1B USD (in 1983 AD) of profit.
 - Business owners may reinvest all or a portion of the income of selling a business within 90 days without taxation.
 - The government shall hold the money in escrow of a liquidation to ensure reinvestment takes place and will pay out as income with taxes deducted if not reinvested.
-- Inheritance or loans from parents shall be taxed as normal income.
+- Personal loans shall be protected by law and require a written contract. Statue of limitations is based on jubilee period dependant on loan amount.
 - Tax code will be written in programming code.
 - There shall be a bug bounty for identifying unknown loopholes.
 - If a loophole is found, reported, and not closed within 30 days you may exploit it.
@@ -127,20 +131,21 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ### Requirements
 - The preferred method of transportation shall be bicycles or electric bikes.
 - All electric bikes must be peddle assist.
-- All gas cars can be traded in for a state sponsored electric car.
+- All operational gas cars can be traded in for a state sponsored electric car with limit one per citizen. These cars must have been registered by the driver for a minimum of 3 years.
 - All public transportation shall be free.
 - Freeways or motorways shall not have a speed limits.
 - Ride-share shall be free through self autonomous driving taxis.
 - There shall be no registration fees or smog check fees.
-- Cars shall smog check once every 6 months to strict guidelines.
+- Gas cars shall no longer be manufactured.
+- Gas cars shall smog check once every 6 months to strict guidelines.
 - Cars parked on the street must be operational.
 - Parking signs cannot have more than 3 rules.
 - Street parking shall be free.
 - There shall be noise ordinances on cars, trucks, and motorcycles.
 - Freeways and congested streets shall be expanded by way of eminent domain.
 - Phones shall be turned off except to make an emergency phone call or using voice control while driving.
+- Emergency vehicle notifications shall happen inside cars (lights or auditory alerts) to minimize siren noise.
 - Wires shall be underground to facilitate flying cars.
-- New gas vehicles shall no longer be sold.
 - Oil is controlled by the government.
 - The state sets the price for oil and gas.
 
@@ -151,7 +156,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 ## Education
 ### Requirements
 - All people shall have free education.
-- Children will be homeschooled by parents, tutors, internet resources, or an AI chatbot.
+- Children will be homeschooled by parents, tutors, internet resources, or AI chatbots.
 - Colleges shall be ranked in tiers but funding shall remain equal to all schools based on the number of students which go to the school.
 - Capacity of each college is set by the state.
 - Professors and university staff shall be government employees.
@@ -162,16 +167,21 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - There shall be different tracks of learning depending on the strengths of the individual.
 - This document will be required reading.
 - Existing schools will be repurposed for the community and as a location where children can play and socialize.
+- School after puberty is optional.
+- Education level may dictate higher levels of voucher values and housing tiers.
 
 ## Commerce
 ### Requirements
 - All land is state owned.
-- People of African decent of 25% or more shall get reparations (25% state sponsored contribution)
-- People of Mexican decent of 25% or more shall get reparations (10% state sponsored contribution)
-- People of Native American decent of 25% or more shall get reparations (25% state sponsored contributions)
+- People of African decent of 25% or more shall get reparations (25% state sponsored contribution).
+- People of Mexican decent of 25% or more shall get reparations (10% state sponsored contribution).
+- People of Native American decent of 25% or more shall get reparations (25% state sponsored contributions).
+- People of Palestinian decent of 25% or more shall get reparations (25% state sponsored contributions).
+- Reparations end after 100 years of implementation of this document.
 - All things not given for free through the state shall be allowed under a capitalistic system.
 - Commercial real estate may be rented by companies and individuals at a fair rate.
 - 10 year leases shall be available for commercial ventures with fair rates with rights for land manipulation within local laws.
+- Subletting is mot allowed.
 - You shall not sublet.
 - You may not raise prices more than inflation.
 - Money shall be tracked through a blockchain ledger.
@@ -180,24 +190,22 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Short selling shall be legal.
 - If the philosopher king does not understand the financial instrument then it shall be forbidden.
 - Currency shall be known as Paxa.
-- The minimum wage shall be determined once a year for full time employees however not applicable for Supgragma businesses.
+- The minimum wage shall automatically increase by 2% for full time employees however not applicable for Supgragma businesses.
 - Contractors shall have no minimum wage.
 - Companies that own a monopoly on a given vertical of business shall be nationalized and converted to Supgrama businesses.
 - There shall be no public or private institutions which offer credit or debt.
 - Unused land shall be requisitioned.
-- Gambling shall be legal and state operated.
+- Gambling shall be legal, require posting income statements, and audits by the state for fairness.
 - Capital investments shall be allocated by the nation for large and small endeavors and the state shall own a portion of the company.
 - Open ended initiatives shall be able to get funding through the government for a portion of the company.
-- Venture capital firms shall be regulated with standardized founder friendly terms and conditions.
-- Grunt work shall be automated.
+- Venture capital firms shall be regulated at the state level.
 - There shall be 2% inflation to encourage investment.
-- Minimum wage shall increase with inflation.
 - Corporations may use SuPragma software to operate.
 - Corporations shall be allocated carbon credits based on their headcount.
 - Carbon credit shall neither be bought or sold.
+- Additional carbon credits must be purchased from the state municipality.
 - Billboards shall be illegal.
 - Crypto can be used but has no legal protection and will be monitored closely for wrong doing or tax evasion.
-- There is no legal recourse for collecting debts from personal loans.
 - Unused commercial real estate will be given to the local communities with self determination on how it is best used.
 - No illegal activities may be advertised.
 - Crypto may not be advertised.
@@ -207,16 +215,20 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - All war shall be forbidden.
 - All arguments which cannot be peacefully resolved shall go to an arbitrator.
 - Each side will flip to fight for the other where the greater of the deals shall be taken.
-- Guns shall be forbidden except for single shot rifles and hand guns for hunting.
-- Police shall carry no weapons.
+- Guns shall be forbidden except for single shot rifles for hunting.
+- All firearm weapons must be registered.
+- Bullets shall require inscription of gun operator.
+- Police shall carry no firearms or lethal weapons.
 - Nuclear weapons shall be prohibited and banned.
-- All existing weapons are to be destroyed (minus single shot rifles, hand guns, and antiques).
+- All existing weapons are to be destroyed (minus single shot rifles and antiques).
 
 ## Justice
 ### Requirements
 - The justice system shall reflect that of the US based system of checks and balances.
 - Prisons shall be rated by recidivism rates and publicly funded (See Champ-Dollon Prison from Switzerland).
 - [See exceptions](Justice System Legal Exceptions)
+- Each continent shall have their own supreme court with rulings specific for each continent.
+- The philosopher king may weigh in on settling conflicting supreme court rulings.
 
 ## Data and Media
 ### Requirements
