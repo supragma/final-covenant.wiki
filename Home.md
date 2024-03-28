@@ -34,19 +34,20 @@ Food is a requirement for all humans and animals. Under the final covenant food 
 - Consumption of any food, drink, or drug is legal given a parent or guardian is present and approves.
 - Pharmaceuticals shall be state run and publicly funded.
 - Being intoxicated in public from any kind of drug will result in jail-time.
-- Any addictive substance/drug or activity may not be advertised (includes but not limited to: drugs, caffeine, alcohol, tobacco, social media, gambling, sex work).
+- Any addictive substance/drug or activity may not be advertised (includes but not limited to: fast foods, drugs, caffeine, alcohol, tobacco, social media, gambling, sex work).
+- Dietary restrictions are subject to local laws to adhere to local culture.
 
 ## Housing
 Housing is a requirements for all humans and pets. Under the final covenant shelter shall be readily available and fit for living.
 ### Requirements
-- Each person shall receive a minimum of 300 sq meters of land to live in
+- Each person shall receive a minimum of 300 square meters of land to live in
 - If a home's capacity is greater than the number of people on the land then others may assigned to live there
 - There shall be different tiers of housing assigned based on contributions to society (mixture of taxes paid, letters of recommendation, societal contributions, time spent at current housing location, and job creation)
 - When a family moves away from a residence a lottery shall take place for the new tenants. 
-- It is possible a family may be downsized or upsized for their living assignment if a member arrives (new birth or marriage) or leaves (childless divorce or child moving out with approved relocation)
+- It is possible a family may be downsized or up sized for their living assignment if a member arrives (new birth or marriage) or leaves (childless divorce or child moving out with approved relocation)
 - Upon finishing the first trimester of a pregnancy, a family will be given the option for a new location.
 - Housing is guaranteed for up to 3 years at any location.
-- The new family which shall move in shall meet the square footage requirement where each member entities them to 300 sq. meters per member.
+- The new family which shall move in shall meet the square footage requirement where each member entities them to 300 square meters per member.
 - There shall be no taxes on land, no rent, or leases on residential housing
 - A person shall have the right to set up temporary living (3 months maximum) on the streets with a trailer provided by the government in their local region.
 - Weekly cleanliness checks will happen. Tenant gets maximum one warning every 3 months. Citations will result in mandatory training and fines levied. Drawers and closets will not be checked for privacy. Eviction and downgrades of living arrangement is also possible.
