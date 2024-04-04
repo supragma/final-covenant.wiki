@@ -151,7 +151,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 
 ## Economy
 ### Requirements
-- See (Inflation and Quantitative Easing)[Inflation and Quantitative Easing]
+- See [Inflation and Quantitative Easing](Inflation and Quantitative Easing)
 
 ## Immigration
 ### Requirements
