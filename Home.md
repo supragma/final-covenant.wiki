@@ -149,6 +149,10 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Oil is controlled by the government.
 - The state sets the price for oil and gas.
 
+## Economy
+### Requirements
+- See (Inflation and Quantitative Easing)[Inflation and Quantitative Easing]
+
 ## Immigration
 ### Requirements
 - People shall be free to move about worldwide as they please granted they have assigned housing or a tourist/business visa.
