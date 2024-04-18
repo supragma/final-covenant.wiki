@@ -365,7 +365,7 @@ State sponsored dating app optimized to find ideal partner.
 
 No artificial caps on trades/career paths.
 
-Make it clear parents who have 12-13 kids will not have a good time.
+Make it clear parents who have 12-13 kids will not be able to provide sufficient education and care for each child and risk their children being taken away for adoption or foster care.
 
 If laws are not enforced then they must be removed.
 
