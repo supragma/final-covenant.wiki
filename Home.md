@@ -336,3 +336,51 @@ People will live by principles in the new world. The following are in order.
 - Courage
 - Good Temper
 - Temperance
+
+
+# TODO
+Free used clothes at organizations like good will and salvation army. Old clothes can be dropped off there of they want to swap. These clothes may be washed and resold/given away if deemed reusable. Otherwise turned to rags and recycled.
+
+No food commercial unless its for organic fresh fruita or vegetables.
+
+Restrictions on what unions can not do.
+
+Divorce law.
+
+Syria, Iran, and Afghanistan all get 15% contribution for 25 years as reparations from the war crimes that the US imposed on them.
+
+Palestinian to get 25%.
+
+Top whistle blowers against government are given $1M 1983 money for their courage.
+
+Leadership and political positions must do Socrates training.
+
+No shadow banning. Any ban must explain exactly what they did wrong. Must have a appeal process within 72 hours. All bans must be public with reason why.
+
+Companies must report their margins to the government if you do more than 1M USD 1983 money. Private and public. Done during tax season for each product line.
+
+Possible libel and slander against an individual cannot be anonymous. However identities can be protected against organizations.
+
+State sponsored dating app optimized to find ideal partner.
+
+No artificial caps on trades/career paths.
+
+Make it clear parents who have 12-13 kids will not have a good time.
+
+If laws are not enforced then they must be removed.
+
+Cap on profit of 25%. 100% tax on anything over.
+
+Physical currency will be actual gold, silver, Platinum. Coins will have RFIDs.
+
+Absolutely no ads targeting children.
+
+Dividends paid out in the same quarter so not get taxes as profit.
+
+10% of outstanding fiat shall be in coins.
+
+Scanned coins are taxable. Phone may scan for coins on person to prevent tax fraud.
+
+Do not allow the same business within 1 mile radius.
+
+Anti-union practices regulation and regulation of union policies and procedures.
