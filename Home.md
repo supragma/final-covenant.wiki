@@ -384,3 +384,5 @@ Scanned coins are taxable. Phone may scan for coins on person to prevent tax fra
 Do not allow the same business within 1 mile radius.
 
 Anti-union practices regulation and regulation of union policies and procedures.
+
+Government agencies must optimize for cost of COGs, quality, and speed.
