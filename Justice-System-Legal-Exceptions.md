@@ -4,7 +4,7 @@ Here are those exceptions:
 
 The primary goal is rehabilitation. Punishment is secondary. The goal is to make everyone a contributing member of society and lower crime by reducing repeat offenders.
 
-If the punishment has been served and a committee of 7 unbiased people have deemed the former prisoner rehabilitated after time served by the former convict, then the crime will be purged from the record. A former convict can appeal yearly to show they have become a contributing member of society to have convictions removed. The firmer convict may show what emails or letters have been written to apologize to the victims. Victims may show up and express if they forgive the perpetrator if the choose to do so. They may not show up to speak against him or her given that the former convict has done the time to pay for the crime.
+If the punishment has been served and a committee of 7 unbiased people have deemed the former prisoner rehabilitated after time served by the former convict, then the crime will be purged from the record. A former convict can appeal yearly to show they have become a contributing member of society to have convictions removed. The former convict may show what emails or letters have been written to apologize to the victims. Victims may show up and express if they forgive the perpetrator if the choose to do so. They may not show up to speak against him or her given that the former convict has done the punishment for the crime.
 
 Each case can have an assigned private investigator up to 24 hours working hours. A judge can extend this time at the request of the defense. The public defenders office is in charge of these private investigators. They must ensure that the load is met and hire as needed.
 
@@ -12,15 +12,15 @@ Pro se shall be treated the same as those with an attorney. The judge, DA, and j
 
 A defendant may challenge a test question given sufficient evidence the question is incorrect in it's answer or did not contain the right answer. A successful challenge will be counted as 5 points on the test. An incorrect challenge will result in losing 1 of the three attempts. You cannot challenge on the last attempt. Review of a challenge must be inspected within 1 day by 3 lawyers. If the result still seems to be in error then the challenger can take bring it up during a court hearing and present their evidence. The study guide must be updated yearly with the new laws passed and defunct laws removed.
 
-As soon as a defandant passes the pro se test while in jail they will be allowed access in the library a computer which has pre-approved websites (100 of the top legal websites) and an AI assistant which specializes in law especially laws in the local county. They can access this computer during waking hours. Their badge will show they can freely access the library during non sleeping hours. In prison this is limited to 2 hours a day.
+As soon as a defendant passes the pro se test while in jail they will be allowed access in the library a computer which has pre-approved websites (100 of the top legal websites) and an AI assistant which specializes in law especially laws in the local county. They can access this computer during waking hours. Their badge will show they can freely access the library during non sleeping hours. In prison this is limited to 2 hours a day.
 
 Public defenders only. Everyone is on the same footing regardless how much they make. Public defenders are randomly assigned.
 
 Public defenders will get no more than 7 cases assigned to them, and 8 in extreme cases where someone is in vacation or there have been a mass increase in possible crime. If public defenders consistently have 8 clients for a span of 6 months then an additional public defender must be hired within one month.
 
-Public defenders must be available to respond to any inquiries within 24 hours. They may choose a day where they do not respond but must let the defendant know which day upon assignment. Any vacations must also be revealed to defandants and a substitute must be assigned. The defandant can choose to keep the substitute when the original public defender returns or go back to the original. Failure to be responsive will result in disciplinary action. Upon 3 failures to be responsive a new public defender can be assigned upon request (this cannot be denied). If this happens with 3 different public defenders than an investigation must take place of the public defender office which can result in disciplinary action. Each offense will be published on the record of the public defender. After a year of no offenses they will be purged.
+Public defenders must be available to respond to any inquiries within 24 hours. They may choose a day where they do not respond but must let the defendant know which day upon assignment. Any vacations must also be revealed to defendants and a substitute must be assigned. The defendant can choose to keep the substitute when the original public defender returns or go back to the original. Failure to be responsive will result in disciplinary action. Upon 3 failures to be responsive a new public defender can be assigned upon request (this cannot be denied). If this happens with 3 different public defenders than an investigation must take place of the public defender office which can result in disciplinary action. Each offense will be published on the record of the public defender. After a year of no offenses they will be purged.
 
-Defendants can make the case to pick a different public defender based on this information which must be available to the defandant in jail. The win/loss record must also be available of each public defender, district attorney, and rulings of each judge.
+Defendants can make the case to pick a different public defender based on this information which must be available to the defendant in jail. The win/loss record must also be available of each public defender, district attorney, and rulings of each judge.
 
 These reviews can be used in justifying raises and promotions.
 
@@ -32,7 +32,7 @@ Both the PD, DA and judge will have access to the latest and greatest AI tools t
 
 At the end of sentencing and before the defendant going to prison or released they may write a review of their lawyer, the private investigator if one was used, the DA and the judge, each of whom may respond to the review.
 
-The public defenders office must be completely separated from the judge and DA. There can be no conflict of interest or bias by the judge or DA against a public defender. Judges shall not have a say in which public defender is assigned. Only the public defender office can choose which PD is assigned. They must explain why that particular PD was assigned and why they are a good fit.
+The public defenders office, judges, and DA shall have completely different departments. There can be no conflict of interest or bias by the judge or DA against a public defender or a judge against the DA. Judges shall not have a say in which public defender is assigned. Only the public defender office can choose which PD is assigned. They must explain why that particular PD was assigned and why they are a good fit. The DA office shall decide which DA gets assigned to a case.
 
 Bail is relative to income, but level of offense may increase this amount. If no income then let go on OR for minor, no victim offense. If you have run away from prosecution for misdemeanor offense in the past 7 years then OR and bail is declined. 14 years for felonies. OR is granted for all offenses that are non violent crimes where there was no bodily injury. Denied if crime is over $1M in 1983 money.
 
@@ -42,7 +42,7 @@ Each person in custody has the right to 3 one hour one on one therapy sessions a
 
 Food shall be organic and healthy but bland. No spices. People in custody may be rewarded spices such as salt and pepper for food behavior.
 
-No commisary in jail or prison.
+No commissary in jail or prison.
 
 Unlimited free calls and video calls in jail. AI will make sure these calls are appropriate otherwise drop the call and lock out the person in custody for an hour and double each time an offense occurs.  Ability to text only the public defender or attorney. 3 calls a week in prison.
 
@@ -54,9 +54,9 @@ Everyone shall have two hours of library time daily. Books stay in the library. 
 
 Everyone who is guilty must serve their sentence in prison and moved out of jail.
 
-Prisoners may enroll in online classes to achieve degrees. A large list of degrees are available and not limited to just a bachelor's. Masters and PhD programs must be available too. Prisoners can submit an application when enrollment happens. Schools must admit 1% of people who are in prison.
+Prisoners may enroll in online classes to achieve degrees. A large list of degrees shall be available and not limited to just a bachelor's. Masters and PhD programs must be available too. Prisoners can submit an application when enrollment happens. Public remote schools must admit 1% of people who are in prison.
 
-Public defenders must appeal once a month for a previously convicted client. This can count as an 8th client temporarily. They may waive this if the public defender office approves it, however this cannot be done back to back months. Appeals and their results will also go on record but anonomized clients.
+Public defenders must appeal once a month for a previously convicted client. This can count as an 8th client temporarily. They may waive this if the public defender office approves it, however this cannot be done back to back months. Appeals and their results will also go on record but clients shall have anonymous clients.
 
 Defendants can choose if the press can witness the trial and broadcast it.
 
@@ -86,27 +86,29 @@ Anyone who commits perjury must have charges filed against them. Perjury can hav
 
 All trials and court hearings will be recorded and available to the DA, PD and defendant to catch any our of transcript actions. These videos are available on a shared drive post trial and may be used in appeals.
 
-A jury may throw out a case with prejudice against a defendant and also order restitution to the defendant for unnecessary time served over 1 day. Restitution may be up to 3 times the salary of the defendant or a daily minimum of the equivalent of $100 dollars from 1983. This will go on a public record of the judge and the DA.
+A jury may throw out a case with prejudice against a defendant and also order restitution to the defendant for unnecessary time served over 3 days. Restitution may be up to 3 times the salary of the defendant or a daily minimum of the equivalent of $100 dollars from 1983. This will go on a public record of the judge and the DA.
 
 All evidence against a defendant shall be accessible to them in an online shared drive pre and post trial. Records of the case shall also be available post trial on a shared drive.
 
-Public defenders are available for civil lawsuits for all people, regardless of income level.
+Public defenders are available for civil lawsuits for all people, regardless of income level. The public defender may petition not to represent a case if a panel on 7 unbiased people agree the case does not warrant representation.
+
+Any member of a panel of 7 committee are subject to investigation for not recusing themselves if there is a conflict of interest.
 
 Appeal courts must be sufficiently staffed to handle the inbound request so that judge spend no more than 32 hours in the court room a week. 
 
-Judges may impose fines that a relative to the defendants income, which will be much higher percentage (as high as 100% for rich individuals). Statistics will be kept for each judge to make sure they are fairly setting the percentage. For people with no income, they may still have the minimum fine imposed for the crime for which they will have to pay (can set up a payment plan) otherwise face up to a maximum of 1 month in jail.
+Judges may impose fines that are relative to the defendants income, which will be much higher percentage (as high as 100% for rich individuals). Statistics will be kept for each judge to make sure they are fairly setting the percentage. For people with no income, they may still have the minimum fine imposed for the crime for which they will have to pay (can set up a payment plan) otherwise face up to a maximum of 1 month in jail.
 
-Any customer/client facing worker will get customer surveys after an interaction. High customer satisfaction shall be an key indicator of success. Wait times shall be less than 5 minutes when checking in or filling paper work.
+Any customer/client facing worker will get customer surveys after an interaction. High customer satisfaction shall be an key indicator of success. Wait times shall be less than 5 minutes when checking in or filling paper work. All paperwork must be available both in paper and online forms. Receipts of paper work filed must be sent via email. 
 
-Monthly statics will be posted by the the county on race, gender, sexual preference, and other categories for charges, and convictions. If a particular group of people are being targeted then an investigation may be called given a petition of 1% of the population of the county. Each county must provide an easy to use petition web site. Other freeform petitions can be created. The county must respond to the top 3 a month. If a petition gets 25% or more the state must respond as well. If it is 50% or more the continent must respond. Changes which will be made must happen within 3 months of response. If 75% or more Raj will respond within 3 months granted no satisfaction changes were made within a month and 50% people marked the changes as unsatisfactory. This requires a county of a minimum population of 1,000.
+Monthly statistics will be posted by the the county on race, gender, sexual preference, and other categories for charges, and convictions. If a particular group of people are being targeted then an investigation may be called given a petition of 1% of the population of the county. Each county must provide an easy to use petition web site. Other freeform petitions can be created. The county must respond to the top 3 a month. If a petition gets 25% or more the state must respond as well. If it is 50% or more the continent must respond. Changes which will be made must happen within 3 months of response. If 75% or more Raj will respond within 3 months granted no satisfaction changes were made within a month and 50% people marked the changes as unsatisfactory. This requires a county of a minimum population of 1,000.
 
 All officers whether on the street, jail, or prison, while on duty shall have their video footage uploaded to a block chain ledger. They must always be on while on duty, no exceptions.
 
 No overtime for police. Must hire appropriate number of officers. Same goes for fire men.
 
-If the competency of a defendant is questioned the doctor which is assigned will be random. The competency test must happen and documented before the next court date. If this does not happen in time it will default to being competent. If the defandant refuses the test then the default shall be incompetent. The compency test will be to see if they understand the charges and simple logical tests. Prosecutors must provide evidence that a defandant is possibly incompetent before questioning their competence. 
+If the competency of a defendant is questioned the doctor which is assigned will be random. The competency test must happen and documented before the next court date. If this does not happen in time it will default to being competent. If the defendant refuses the test then the default shall be incompetent. The compency test will be to see if they understand the charges and simple logical tests. Prosecutors must provide evidence that a defendant is possibly incompetent before questioning their competence. 
 
-Whistleblowers will get financial compensation depending on the level of fraud reported. They will get up to ten years salary at the position they were in. There are ten levels of fraud, each giving an additional year of compensation. They will be celerabted by the government for standing up for what is right and heralded as a hero on the news (they can opt out if they choose).
+Whistleblowers will get financial compensation depending on the level of fraud reported. They will get up to ten years salary at the position they were in. There are ten levels of fraud, each giving an additional year of compensation. They will be celebrated by the government for standing up for what is right and heralded as a hero on the news (they can opt out if they choose).
 
 All programs and court mandates are free of charge.
 
@@ -116,9 +118,11 @@ The writ of habeas corpus may never be suspended.
 
 All appeals which are granted will go on the record of the previous judges and DAs.
 
-Higher level courts will have the defendant, PD, judge and DA anonomized to prevent bias. The higher level judge must reveal any and all conflicts of interest and if they know of the case previously. If a conflict of interest or the judge failed to disclose knowledge about the case is found after the fact, the judge must be tried by the supreme court with a maximum sentence of 1 year and a minimum of 1 month. 
+Higher level courts will have the defendant, PD, judge and DA anonomized to prevent bias. The higher level judge must reveal any and all conflicts of interest and if they know of the case previously. If a conflict of interest or the judge failed to disclose knowledge about the case is found after the fact, the judge must be tried by the supreme court with a maximum sentence of 1 year and a minimum of 1 month.
 
-Submitted forms must be done online and written to a blockchain ledger.
+The supreme Court shall have 9 Judges and selected by Raj. Raj may solicit recommendations although not required to. These judges will answer to a panel to make sure no corruption takes place however Raj may override a decision.
+
+Submitted forms must be done online and written to a private blockchain ledger. Inspections of this ledger require a warrant.
 
 Appeals must get a response within 30 days and writs in 1 week, failure to do so will go on the record of the judge assigned. Judges who are repeat offenders (10 in a calendar year will be reprimanded and in severe cases reassigned to public defender work).
 
