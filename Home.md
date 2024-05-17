@@ -659,3 +659,27 @@ Double reporting for organizations/departments. Each department will have a proc
 Random 7 adults will be selected from each region (with 2 backups) as committee for suggestions and recommendations to Raj. New committee selected every year 3 months prior to complete required training. These members will be anonymous until their service is over and if exposed must be replaced by a backup (only spouses may know). All recommendations and feedback (must be submitted via web forms) will be public after serving their time. Payment for services will happen after service ($1M for the year). Monthly feedback will have responses by Raj or a delegated person. Each item will be marked if there is to be an action item and deadline for action, new policy or procedure. Failure to provide any feedback or suggestion in a month will make them subject to replacement after a warning. If Raj flags a person for replacement then he will explain why said person was replaced but the person shall remain anonymous.
 
 Raj and global leaders may also solicit feedback from academics from public schools.
+
+There is no minimum wage.
+
+Businesses must be registered at a global level. Creating a new organization should not take longer than 30 minutes and fees for incorporating are 20 paxas (never to increase). Federal, state, or Local governments may have additional requirements but not additional fees.
+
+X Corporation: This refers to a limited liability company or corporation. The owners (shareholders) have limited personal liability for the company's debts and obligations. Their personal assets are protected in case the company goes bankrupt or faces lawsuits.
+
+Z Corporation: Pass-through entity. With this structure, the company's profits and losses "pass through" to the owners' personal tax returns. The owners pay personal income tax on their share of the profits.
+
+Sole proprietorship and Y partnerships: Still require registration but only 5 paxas. Required for taxation purposes. Has no liability protection. Personal assets may be at risk in case if lawsuits based on ownership percentage. 
+
+Each business shall receive a banking account in which initial funding can be sent. Taxation is calculated based on activity there and will be automatically deducted.
+
+While X corporations and Z corporations provide liability protection for owners regarding the corporations' debts and obligations in the normal course of business, this protection does not extend to illegal activities. If an organization, whether an X corporation or a Z corporation, violates laws or regulations, the owners, executives, and other responsible parties within the organization can be held personally liable. There is no indemnification or liability shield for individuals involved in unlawful conduct committed through the corporation."
+
+In other words, the corporate form and liability protection only applies to lawful business activities. If corporate representatives, owners, or management engage in illegal acts through the corporation, they can face personal civil and criminal liability despite the corporation's structure. The corporate veil does not protect against individual liability for illegal actions.
+
+Shell corporations are illegal and movement of money in other to evade taxes can result in fines and jail time of those involved. 
+
+Former employees, owners and executives may be liable for illegal activity at a corporation with no statue of limitations. 
+
+There shall be no tariffs or subsidy between states or countries.
+
+Closing a corporation is free and there is a three year period where it can be revived for double the inital fee. Closing a corporation does not remove legal liabilities from illicit activities.
