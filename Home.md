@@ -603,3 +603,59 @@ Children are 15 and younger.
 If a company knows of issues of their products which can harm consumers and doesn't not disclose it on the product itself, that company will be severely punished with fines and jail time for executives.
 
 There will be a department for investigation of politicians for possible corruption and conflicts of interest. Another department for consumer protection. Another for corporate corruption. Another department for police corruption. A worldwide internal affairs agency to seek out corruption of other agencies, the heads of these agencies report directly to the king of kings and may investigate kings on down. These agencies operate outside the legal department but must still get warrants for investigation from federal judges. The heads of each department shall be assigned by the kings of each continent. Kings are ultimately liable for not quelling corruption. Kings may petition to have people or parties punished outside the legal department. Kings may not violate any civil rights of individuals. Kings may also pardon as they see fit but not punish outside the legal system. Kings may be removed and replaced as the king of kings see fit. Kings are also not above the law and may have punishment by the king of kings. King of kings has ultimate immunity and ethernal kingship.
+
+There will be a world wide agency regarding the management of whatever goes into space. 
+
+Global air traffic control for planes and personal flight vechicles.
+
+Maritime department. In charge of fishing laws and ocean recovery far any large bodies of water.
+
+You may not use your own money for political campaigns.
+
+No stock market but can do public funding for rounds. Private companies only buy must do difference levels of reporting based on revenue. The higher the revenue the higher the requirements to do corporate social responsibility.
+
+Any regulations that are tiered based on revenue should increase with the 2% target rate for inflation.
+
+Dental includes braces and cosmetics.
+
+Acne scar removal is covered.
+
+Go over supragma and make it more pragmatic and how contractors interact with system.
+Gynecomastia is covered.
+
+Free eyeglasses yearly and treatment for poor eyesight (prescription reversal treatment).
+
+Cutting edge prosthetics are covered.
+
+Liposuction covered for those who gained weight due to non-organic food.
+
+Pets may be only domesticated animals (dogs and cats, certain birds (parrots, chickens, cockatoos, and macaws) rabbits, gerbals, hamsters. Non venomous non-endangered snakes and reptiles which are local to the ecosystem.
+
+No defecation in public.
+
+Prison time public works are completely optional but pay nothing. 
+
+Existing laws are in effect until roll over to newly created laws.
+
+Data collected from devices/vehicles may not be shared unless the user explicitly allows it. Share opting in must be clear and separate from terms and conditions.
+
+Priority is to place the parentless children when new system takes over.
+
+Priority of departments:
+Food department
+Healthcare
+Children department
+Housing department
+Justice system department
+Mental health department
+Police departments
+
+TBD bootstrap plan for transition from old system to new system.
+
+Citizen's arrest and enforcement.
+
+Double reporting for organizations/departments. Each department will have a procedure, policy and enforcement global organization. The heads of each global organization will be placed by Raj and subject to replacement at any point. Heads will report to Raj directly as well as kings. Raj may delegate this to a  committee also appointed by Raj and are subject to replacement at any point. 
+
+Random 7 adults will be selected from each region (with 2 backups) as committee for suggestions and recommendations to Raj. New committee selected every year 3 months prior to complete required training. These members will be anonymous until their service is over and if exposed must be replaced by a backup (only spouses may know). All recommendations and feedback (must be submitted via web forms) will be public after serving their time. Payment for services will happen after service ($1M for the year). Monthly feedback will have responses by Raj or a delegated person. Each item will be marked if there is to be an action item and deadline for action, new policy or procedure. Failure to provide any feedback or suggestion in a month will make them subject to replacement after a warning. If Raj flags a person for replacement then he will explain why said person was replaced but the person shall remain anonymous.
+
+Raj and global leaders may also solicit feedback from academics from public schools.
