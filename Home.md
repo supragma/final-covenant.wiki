@@ -386,3 +386,220 @@ Do not allow the same business within 1 mile radius.
 Anti-union practices regulation and regulation of union policies and procedures.
 
 Government agencies must optimize for cost of COGs, quality, and speed.
+
+Mainstream Social media (1M users or more)  requires a true ID and biometrics to post. Government will provide a IDP for apps to use which have in person verified people. Must be post puberty (16 and over) to engage.
+
+All electronic devices must have a minimum of 3 year warranty.
+
+No tariffs between countries or states.
+
+Maritime law
+Creating a comprehensive set of maritime laws involves addressing the complex and specific challenges of the maritime environment. Here are ten key laws I would propose for a robust maritime legal framework:
+
+1. **Safety Regulations for Vessels** - Mandate strict safety standards for the construction, maintenance, and operation of all vessels to prevent accidents.
+
+2. **Pollution Control** - Implement stringent regulations to prevent pollution from ships, including oil spills and waste disposal at sea, with severe penalties for violations.
+
+3. **Crew Training and Certification** - Require thorough training and certification for all crew members on safety, emergency response, and environmental protection practices.
+
+4. **Search and Rescue Operations** - Establish protocols for effective and prompt search and rescue operations to assist vessels in distress.
+
+5. **Maritime Security** - Enforce laws to combat piracy, armed robbery, and other maritime crimes through international cooperation and security measures.
+
+6. **Navigation and Shipping Routes** - Regulate shipping lanes and navigational practices to ensure safe and efficient passage of vessels in congested or dangerous waters.
+
+7. **Protection of Marine Life** - Protect marine ecosystems and wildlife from the impacts of maritime activities, including fishing, shipping, and exploration.
+
+8. **Maritime Insurance and Liability** - Define clear regulations on maritime insurance and liability issues to ensure that damages and losses are adequately covered.
+
+9. **Arbitration and Dispute Resolution** - Establish effective mechanisms for the resolution of disputes related to maritime commerce, including charter parties, cargo claims, and maritime injuries.
+
+10. **International Cooperation and Compliance** - Promote international agreements and cooperation to ensure compliance with global maritime standards and facilitate seamless maritime operations across borders.
+
+These laws would aim to ensure safety, protect the environment, and facilitate the smooth operation of global maritime activities, crucial for an industry that plays a vital role in international trade and economic stability.
+
+Animal law
+For animal law, crafting effective legislation involves ensuring the welfare, protection, and rights of animals across various contexts. Here are ten foundational laws that would greatly benefit animal protection:
+
+1. **Anti-Cruelty Statutes** - Prohibit all forms of animal cruelty, neglect, and abuse, including both physical harm and neglect of basic needs.
+
+2. **Regulation of Animal Breeding** - Establish strict licensing and standards for animal breeders to prevent overbreeding and ensure proper care and socialization of animals.
+
+3. **Wildlife Conservation** - Enact laws to protect endangered species and their habitats, regulate hunting and trade, and promote biodiversity conservation efforts.
+
+4. **Animal Testing Regulations** - Implement strict controls on the use of animals in scientific research, including requirements for humane treatment and the pursuit of alternative testing methods.
+
+5. **Companion Animal Protection** - Create laws that regulate the sale and transfer of pets, require identification and registration, and promote responsible pet ownership.
+
+6. **Farm Animal Welfare** - Set high standards for the housing, feeding, and general welfare of farm animals, with specific regulations on the transportation and slaughter practices to ensure humane treatment.
+
+7. **Zoo and Circus Animal Regulations** - Establish standards for the care and treatment of animals kept in zoos and used in entertainment, ensuring their well-being and prohibiting abusive practices.
+
+8. **Animal Control and Shelter Laws** - Provide guidelines for animal control operations and shelters, including requirements for humane treatment, veterinary care, and efforts to promote adoption.
+
+9. **Public Interaction with Animals** - Regulate situations where the public interacts with animals, such as riding stables, petting zoos, and animal exhibitions, to ensure safety and humane treatment.
+
+10. **Legal Standing for Animals** - Advance laws that allow for legal representation or guardianship of animals in court, recognizing their well-being as a matter of legal concern.
+
+These laws would help ensure that animals are treated with respect and dignity, promoting their welfare and protecting them from harm across various environments and uses.
+
+Entertainment law
+For entertainment law, effective legislation would cover a broad spectrum of activities related to the creation, production, and distribution of entertainment content. Here are ten foundational laws that would benefit the entertainment industry:
+
+1. **Intellectual Property Rights Protection** - Strengthen laws that protect copyrights, trademarks, and patents to ensure creators can control and profit from their works.
+
+2. **Fair Contracting Practices** - Mandate transparent and fair contract negotiations between talent (actors, musicians, writers) and producers/studios to prevent exploitative practices.
+
+3. **Digital Rights and Distribution** - Regulate the distribution of digital content to protect against unauthorized use while ensuring that rights holders are compensated appropriately.
+
+4. **Privacy and Publicity Rights** - Enforce laws that protect individuals’ rights to privacy and control over their likeness, including how images and personal information are used in the public domain.
+
+5. **Labor Regulations in Entertainment** - Establish specific labor laws that protect entertainment workers, including child actors, stunt performers, and crew members, ensuring fair wages, safe working conditions, and reasonable working hours.
+
+6. **Royalty and Residual Management** - Create robust systems for tracking royalties and residuals to ensure that all contributors to a project are fairly compensated over its lifecycle.
+
+7. **Anti-Piracy Measures** - Implement strong anti-piracy laws to combat the unauthorized copying and distribution of movies, music, software, and other creative works.
+
+8. **Media Censorship and Regulation** - Define clear guidelines regarding censorship to balance creative freedom with cultural sensitivity, without unnecessary governmental overreach.
+
+9. **Tax Incentives for Production** - Provide tax incentives to encourage film, television, and music production within certain locales, promoting local economic development.
+
+10. **Dispute Resolution Mechanisms** - Establish specialized dispute resolution mechanisms for the entertainment industry to handle conflicts that may arise from copyright issues, contract disputes, and other industry-specific concerns.
+
+These laws would provide a framework that supports creative endeavors, protects the rights of creators and participants, and helps the entertainment industry manage its unique set of challenges and opportunities.
+
+Sports law
+
+Schools shall raffle tickets at a set price with 2 tickets at a time. Student athletes get 25% of earnings spread evenly for those on the team.
+
+Students may get endorsements.
+
+In sports law, effective legislation encompasses a broad array of issues ranging from the management of sports organizations to the protection of individual athletes. Here are ten key laws that would significantly benefit the field of sports law:
+
+1. **Athlete Health and Safety Regulations** - Enforce strict safety protocols and health standards to protect athletes from injuries and long-term health issues, including concussion protocols.
+
+2. **Anti-Doping Regulations** - Implement comprehensive anti-doping regulations to maintain fairness and integrity in sports, including strict testing and penalties for violations.
+
+3. **Contract Standards and Enforcement** - Standardize contracts for athletes and coaches to ensure fairness and clarity, and provide mechanisms for enforcement and dispute resolution.
+
+4. **Sports Agent Regulations** - License and regulate sports agents to ensure ethical representation of athletes, including transparency in dealings and avoidance of conflicts of interest.
+
+5. **Youth Sports Protection** - Establish regulations that protect young athletes from exploitation and over-training, and promote educational opportunities alongside athletic participation.
+
+6. **Gender Equality and Access** - Ensure equal opportunities and treatment for all athletes, regardless of gender, including compliance with laws like Title IX in the United States.
+
+7. **Accessibility in Sports** - Promote the inclusion of disabled athletes in sports, providing for necessary accommodations and supporting the development of para-sports.
+
+8. **Sports Betting Regulations** - Govern sports betting to prevent match-fixing and corruption, ensuring that betting activities are conducted legally and transparently.
+
+9. **Fair Competition Laws** - Enforce rules that promote fair competition, preventing monopolistic practices and supporting smaller, independent sports organizations.
+
+10. **Media Rights and Broadcasting** - Regulate the distribution of media rights to ensure that sports organizations and athletes receive fair compensation for broadcasts and other media exposure.
+
+These laws would help create a safer, fairer, and more inclusive environment across all levels of sports, ensuring that the industry operates with integrity and respects the rights and well-being of its participants.
+
+Cars and trucks get 10 year warranty. 
+
+Furniture gets 10 years.
+
+Motorcycle get 3 years.
+
+Appliances get ten years.
+
+If I were to propose ten universal consumer protection laws that could be beneficial globally, they might look something like this:
+
+1. **Right to Safety** - Consumers should be protected against products, production processes, and services that are hazardous to health or life.
+
+2. **Right to Be Informed** - Clear information about products and services should be provided, ensuring consumers can make informed purchasing decisions.
+
+3. **Right to Choose Freely** - Markets should offer a variety of products and services at competitive prices with assured quality.
+
+4. **Right to be Heard** - Consumers' interests should receive full and sympathetic consideration in the formulation of policies and fair treatment in dispute resolution.
+
+5. **Right to Privacy** - Consumers' data should be protected from unauthorized use and sharing.
+
+6. **Right to Redress** - Consumers should be entitled to a fair settlement of just claims, including compensation for misrepresentation, shoddy goods, or unsatisfactory services.
+
+7. **Right to Consumer Education** - Consumers should be provided with skills needed to make informed choices about goods and services, while being made aware of basic consumer rights and responsibilities.
+
+8. **Environmental Protection** - Products and services should be designed and used in a way that respects environmental sustainability, minimizing pollution and waste while conserving resources.
+
+9. **Protection from Predatory Practices** - Measures should be in place to protect consumers from unfair or deceptive financing practices including high interest rates and unethical lending practices.
+
+10. **Global Consumer Protection Standards** - Encourage the development and implementation of international standards and systems for the safety and quality of goods and services.
+
+
+Tax rates may vary depending on the state of the economy.
+
+Prevent too much family merging: 
+- Financial penalties scaled to their income level that increase for each additional family merger they directly caused.
+- Each family merger resets the housing tier
+- One person may only have a maximum of 3 concurrent children (each additional child will increase their taxation rate, have to pay an increasing income appropriate fine per child, require training and education for parenthood which grows in scope with the number of concurrent children you have, if you are unable to pay the fine or hit 5 concurrent children you will be put on house arrest until you have 0 concurrent children.)
+- Children may be taken away if they do not receive the love, time and education they require and the parents may face training, fines, and possible house arrest.
+- Prioritized housing assignments - Stable two-parent families could receive priority for more desirable housing locations/sizes over single parents or those merging multiple families.
+- Tax credits for stable 2 or 1 parent households (same sex marriage with adopted kids is fine) per child with no limit on concurrent children raised. If a spouse has anandoned their family they will be required to pay child support and may have prison terms. Tax breaks apply for a single parent as well but 50% less of by choice.
+
+Contraception is free and easily available.
+
+With from home until public transit is fixed if commute is greater than 30 minutes.
+
+Children are 12 and under or puberty whatever is later.
+
+Right to be forgotten after 7 years.
+
+Required ethics, leadership, and other training for all political positions.
+
+If required to move then there is a reimbursement for improvements made to the current establishment. Reimbursement percentages depends on how long tenets haev lived there (ie <1 year 100 percent).
+
+Tenants are liable for any damages to the property.
+
+Moving services are government run and apart of housing authority.
+
+Low denomination currency less than one paxa will be entirely low value metal. Physical currency that is a paxa or more will contain an RFID with a serial number, and unique ID. Each coin will be digitally signed with certificate rotation every year. These certificates will be highly guarded and if leaked that currency will be passed out over a 2 year time period. The RFID will have a colission algorithm so that coins can be counted in batches. The outer ring of the coin shall be thin and have different metallic material (palldium, copper, silver, gold, platinum, etc.). The coins will have a physical unclonable function (PUF) and secure encapsulation. The more advanced the security measures (asymmetrical encryption, PUF, etc) are applied on higher value coins, where when it is not cost effective to clone denominations may forgo the security feature if it requires high cost. A yearly audit will weigh cost/benefit for security features for the next year mint. With the cost going down on methods over time due to scale, more secure methods may make it onto lower denominations. Money will be tracked to ensure if a currency is cloned, it will be flagged for possible fraud (ie same serial number shows up in two very far locations). There will be no paper money or paper checks. There will be no fees on transactions but money is tracked due for taxation purposes. This data may never be sold by the government to third parties and the data will be available for the particular consumer or business via an online portal for full transparency. This same site will allow you to pay taxes for cash only businesses or digital/cash hybrid businesses (for taxes which are not automatically deducted upon transfer). Tampering with the currency is a criminal offense unless done to expose vulnerabilities (reported novel vulnerabilities will garner a bug bounty). Currency with high vulnerabilities are subject to be taken out of circulation or have are recall. Each coin shall have the denomination, the year it was minted for ease of recall, and art on both sides following a unique theme. For cents the denominations are 1¢, 5¢, and 25¢. Paxa denominations are powers of 2, starting at 1. The physical coin system will be introduced after the digital currency once a thorough investigation of methods and infrastructure is set up. This should not take longer than 4 years after the digital systek is live.
+
+Free government sponsored streaming service for all material in public domain.
+
+Violent and sexual movies may not be viewed by children unless guardian is present.
+
+Here is a proposed comprehensive law to address price gouging by corporations:
+
+The Corporate Fair Pricing Act
+
+Section 1: Definitions
+"Price gouging" refers to a seller raising the prices of goods or services to a level that:
+a) Represents an excessive and unjustified increase compared to the seller's costs; and
+b) Grossly exceeds the price at which similar or substitute goods or services are readily available in the local area.
+
+Section 2: Prohibited Conduct
+It is unlawful for any corporation to engage in price gouging in the sale of goods or services in the following circumstances:
+a) During a declared state of emergency or disaster;
+b) For goods or services designated as essentials by the relevant government agency; 
+c) When the corporation possesses a dominant market share allowing it to exercise excessive market power.
+
+Section 3: Factors for Determining Price Gouging
+In determining if a corporation has engaged in price gouging, the following non-exhaustive factors shall be considered:
+a) The pricing conduct in question compared to the seller's costs, supply chain costs, and profit margins for said goods/services;
+b) Prevailing market prices and price fluctuations for similar goods/services in the local area before the pricing conduct occurred;  
+c) Any circumstances restricting supply or causing a price fluctuation, such as emergencies, shortages, or extraordinary demand increases.
+
+Section 4: Enforcement and Penalties
+a) The [designated agency] shall have authority to investigate complaints of price gouging and issue civil penalties up to the greater of $500,000 or triple the amount of excess revenue derived from price gouging.
+b) The [State/Federal] Attorney General may bring criminal actions against corporations found to have willfully and egregiously violated this Act. Penalties include fines up to $10 million and potential corporate dissolution.
+c) Consumers shall have a private right of action with potential remedies including restitution and punitive damages.
+
+Section 5: Exemptions 
+The following shall be exempt from the prohibitions in this Act:
+a) Price increases directly attributable to increased taxes, fees, or supply costs outside the seller's control;
+b) Reasonable price differentials due to rebates, discounts, vouchers or competitive pricing between geographic locations.
+
+Subletting is not allowed.
+
+Laws cannot limit hours of businesses.
+
+Zoos shall be only for animal rehabilitation.
+
+Children are 15 and younger.
+
+If a company knows of issues of their products which can harm consumers and doesn't not disclose it on the product itself, that company will be severely punished with fines and jail time for executives.
+
+There will be a department for investigation of politicians for possible corruption and conflicts of interest. Another department for consumer protection. Another for corporate corruption. Another department for police corruption. A worldwide internal affairs agency to seek out corruption of other agencies, the heads of these agencies report directly to the king of kings and may investigate kings on down. These agencies operate outside the legal department but must still get warrants for investigation from federal judges. The heads of each department shall be assigned by the kings of each continent. Kings are ultimately liable for not quelling corruption. Kings may petition to have people or parties punished outside the legal department. Kings may not violate any civil rights of individuals. Kings may also pardon as they see fit but not punish outside the legal system. Kings may be removed and replaced as the king of kings see fit. Kings are also not above the law and may have punishment by the king of kings. King of kings has ultimate immunity and ethernal kingship.
