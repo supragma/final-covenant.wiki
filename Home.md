@@ -341,7 +341,7 @@ People will live by principles in the new world. The following are in order.
 # TODO
 Free used clothes at organizations like good will and salvation army. Old clothes can be dropped off there of they want to swap. These clothes may be washed and resold/given away if deemed reusable. Otherwise turned to rags and recycled.
 
-No food commercial unless its for organic fresh fruita or vegetables.
+No food or drink commercials.
 
 Restrictions on what unions can not do.
 
