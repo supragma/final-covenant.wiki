@@ -682,4 +682,270 @@ Former employees, owners and executives may be liable for illegal activity at a 
 
 There shall be no tariffs or subsidy between states or countries.
 
-Closing a corporation is free and there is a three year period where it can be revived for double the inital fee. Closing a corporation does not remove legal liabilities from illicit activities.
+Closing a corporation is free and there is a three year period where it can be revived for double the initial fee. Closing a corporation does not remove legal liabilities from illicit activities.
+
+
+Need to be able to function with current tech and then improve over time as new technology is introduced. 
+
+Use global IDP once available for all large scale applications (government required apps and public applications which have 1M users or more).
+
+All pesticides and herbicides must be organic.
+
+The food supply must be randomly tested for illegal ingredients/residues.
+
+You may rent out rooms from your home is there is extra capacity.
+
+All phone calls must come from verified users and encrypted. Meta data may not be collected outside of logging. This data may not be shared with third parties.
+
+No tipping on self service devices.
+
+Employers are liabale for the safety of their employees.
+
+No heaven banning.
+
+Plan on moving away from plastics to natural materials that are non toxic to humans and animals
+
+Upon divorce all assets get split evenly among spouses unless there is infidelity, physical abuse, or abandonment in case the wronged spouse gets all assets. No prenups allowed. Abandonment consists of where a spouse makes a multitude of attempts over the course of a year to meet in person with failure of the spouse. If a spouse is not trying to reconcile in good faith it may still be considered abandoment. Abandonment can be physical, sexual, or emotional. A court may reverse a decision and even move all assets to the other party if fraud is involved. Satute of limitations is 25 years from last good faith contact attempt.
+
+Every person 16 and up will have a government sponsored email. 15GB limit to start and additional 1GB each year added. Email is tied to their IDP account. Government access requires a warrant to data or wire tapping for any communication method. 
+
+Government may not buy non-anonymous data from companies. Government departments or employees may not deanononize the data. Doing so shall result in fines and prison time for offending parties.
+
+Any gifts, loans, or meals given to an employee of the state must be declared.
+
+Child abuse and corporal punishment is forbidden and may result in parenthood training/therapy/fines/jailtime depending on level of abuse. If a child is abusive to other children or bullying them the parents are liable.
+
+Dating apps are illegal. Escort and prostitution apps (male and female) are permitted.
+
+Wearing a symbol of a butterfly let's others know you are open to meeting a partner.
+
+Child molestation can be a life time offense. Spouse is liable for allowing it to happen.
+
+Access to pornography requires IDP account holders to be 16 or older.
+
+Lawsuits lawsuit against a department comes out of their budget. Settlements and judgements may be paid out over up to 100 years time. Perpetrators and conspirtators in a department are liable for any laws broken and are personally liable for damages if it is found that they acted on their own. Department whistleblowers may be rewarded financially for their exposure of individuals and department corruption depending on the level of fraud. False accusations of corruption may result in a fine and possible jail time.
+
+Small claims lawsuits 5,000 USD (in 1983 money) can be done twice a year. A person may file up to a maximum of 12 small claims suits but loses their right for the year if any are found to be frivolous.
+
+There are no court fees for lawsuits for the first one in the year. Lawsuit filing fees beyond the first one are applicable and up to local states to set the amount.
+
+Innmates of jails and prison will have a web application where they can report corruption of officials. These officials will not be made aware they are being investigated nor who reported them. Random investigations shall take place throughout the year to prevent suspicion. Innmates may receive financial compensation for exposure depending on the level of corruption or fraud exposed. No prison time may be reduced. Upon successful exposure the innmate has the option to be moved to another facility.
+
+Inmates may not get time taken off for good behavior but they may have time added on for infractions.
+
+No vending machines or food allowed during visits from friends or family in prison or jail. Visitors must go through body scans to prevent contraband smuggling. Visitors who are caught with attempt to smuggle contrband must be tried in court. Prisoners caught with contraband can face an additional 3 months may be added to a prisoner's sentence, and double (exponential growth) each additional time caught. Staff who are smuggling, helping smuggling, or turning a blind eye must be prosecuted. Any contraband which makes it into the system must be investigated with all vulnerabilities patched. Methods and techniques which expose how it eas done must be shared on a website with all other jails and prisons. These jails and prisons must implement the patch within 90 days.
+
+Bug bounty program. If a prisoner is able to successfully sneak in contraband and willfully exposes the vulnerability they may be financially rewarded. A web app lets them report the vulnerability and a third party can come and verfiy they have the contraband. They may not be punished or face retribution for exposing the vulnerability. They have the option to move to another facility upon successful exposure. The new facility may not know the reason for transitioning. These exposures must be annonomized on the prisom vulnerability website. The reward comes out of the budget of that particular local department that was exposed.
+
+Special circumstances Raj may impose the death penalty or corporal punishment for heinous crimes or those who have no chance of rehabilitation.
+
+No soliciting prostitution in public.
+
+Boy who cried wolf. If an accusation is false or fraudulent then that goes on the record of person which can be used against them to discredit their testimony of other criminal matters. False testimony shall go on their record for 10 years before being purged. Each perjury may result in doubling of fines/prison time upon each new offense. Regardless of their previous false testimony, investigations must take place.
+
+No social media/content non-educational on Sundays.
+
+Deserting a child (15 and under) is a felony.
+
+An adult can request to move near their parents within a 1km radius.
+
+No alimony upon divorce. Hiding assets or selling them prior on purpose to harm your spouse prior /during divorce is a felony.
+
+Based on DNA each person will get a hash(DNA) for their global ID. 
+
+Medical records will be tied to your global ID and accessible to medical staff. A person must permit which organizations have access to this information. Sharing this information without authorization is subjects to fines and possible jail time for prepretaters and cheifs of organizations if there was an organizational malfeasance and ignorance/failure of best practices to protect the data.
+
+Medical data will use a worldwide schema and data structure that is also human readable (json,yaml,etc). Possibly FHIR based.
+
+Adults without children under the age of 5 must do a minimum of 4 hours a week of community service to retain benefits such as free devices, internet, mobile data, texting, schooling, and free transit (food, shelter and healthcare will always be provided). Children over the age of 4 must be included in the community work with their parents. Imdividuals with income are exempt. You may bank hours if you choose for time off for a vacation, etc. People may register groups and track volunteer hours for participants. There will also be state sponsored events (ocean, rivers, lake, and beach cleanup, street cleanup, children events, local sporting events, events for children, and so on). Doing fraudulent accounting or misrepresenting time spent may result in fines and/or jail time.
+
+There will be a department of community service in each neighborhood.
+
+Peaceful protest do not need permission of the government.
+
+Designing products and goods intentionally to be less durable is illegal.
+
+Must have audit trail for medical records.
+
+Must have audit trail for public video surveillance.
+
+Libraries will be world wide and provide books, magazines, Internet, audio books, movies at a minimum.
+
+No loitering laws for public areas (does not apply if they are disruptive).
+
+Control burns near polulated areas.
+
+Impersonating as others online is illegal. You may be anonymous on apps with less than 1M users. Parody accounts are allowed but must be labeled clearly in all content generated.
+
+Those that go to prison lose any state positions. They may rerun after time served.
+
+Manage sustainable and safe farming. No adverse effects on neighboring environment especially streams, rivers, and other bodies of water.
+
+TODO: Rethink farm policy.
+
+There will be adequate medical staff at prisons.
+
+Impersonation of any government offical or position is a crime
+
+Companies are liable for malicious and fraudulent app, services, and website ads.
+
+Providing and service or product that does not offer what is advertised illegal and the company providing it is liable.
+
+Electricity for automobiles shall not be taxed.
+
+Colleges and universities will have all assignments and homework done in person using either pen/pencil and paper or school controlled laptops.
+
+At all levels of government Raj has the right to fire and replace with a person of his choosing.
+
+Redo supragma for government version. Fork wiki for govpragma.
+
+I internet and phone/text/data will be state run and available for free.
+
+No cloning your own consciousness.
+
+No robotics which are designed to harm humans or animals.
+
+6 month depression boot camp for those that are in a deep depression. This will include therapy, exercise, eating right, etc.
+
+Laws that are rarely enforced and selectively applied can be voided by TODO
+
+No AI can be put into any device for the purpose of malintent or harm to others.
+
+All traffic lights will use AI to optimize traffic.
+
+Products that add sugar must have it clearly labeled on front of packaging.
+
+
+
+Need to be able to function with current tech and then improve over time as new technology is introduced. 
+
+Use global IDP once available for all large scale applications (government required apps and public applications which have 1M users or more).
+
+All pesticides and herbicides must be organic.
+
+The food supply must be randomly tested for illegal ingredients/residues.
+
+You may rent out rooms from your home is there is extra capacity.
+
+All phone calls must come from verified users and encrypted. Meta data may not be collected outside of logging. This data may not be shared with third parties.
+
+No tipping on self service devices.
+
+Employers are liabale for the safety of their employees.
+
+No heaven banning.
+
+Plan on moving away from plastics to natural materials that are non toxic to humans and animals
+
+Upon divorce all assets get split evenly among spouses unless there is infidelity, physical abuse, or abandonment in case the wronged spouse gets all assets. No prenups allowed. Abandonment consists of where a spouse makes a multitude of attempts over the course of a year to meet in person with failure of the spouse. If a spouse is not trying to reconcile in good faith it may still be considered abandoment. Abandonment can be physical, sexual, or emotional. A court may reverse a decision and even move all assets to the other party if fraud is involved. Satute of limitations is 25 years from last good faith contact attempt.
+
+Every person 16 and up will have a government sponsored email. 15GB limit to start and additional 1GB each year added. Email is tied to their IDP account. Government access requires a warrant to data or wire tapping for any communication method. 
+
+Government may not buy non-anonymous data from companies. Government departments or employees may not deanononize the data. Doing so shall result in fines and prison time for offending parties.
+
+Any gifts, loans, or meals given to an employee of the state must be declared.
+
+Child abuse and corporal punishment is forbidden and may result in parenthood training/therapy/fines/jailtime depending on level of abuse. If a child is abusive to other children or bullying them the parents are liable.
+
+Dating apps are illegal. Escort and prostitution apps (male and female) are permitted.
+
+Wearing a symbol of a butterfly let's others know you are open to meeting a partner.
+
+Child molestation can be a life time offense. Spouse is liable for allowing it to happen.
+
+Access to pornography requires IDP account holders to be 16 or older.
+
+Lawsuits lawsuit against a department comes out of their budget. Settlements and judgements may be paid out over up to 100 years time. Perpetrators and conspirtators in a department are liable for any laws broken and are personally liable for damages if it is found that they acted on their own. Department whistleblowers may be rewarded financially for their exposure of individuals and department corruption depending on the level of fraud. False accusations of corruption may result in a fine and possible jail time.
+
+Small claims lawsuits 5,000 USD (in 1983 money) can be done twice a year. A person may file up to a maximum of 12 small claims suits but loses their right for the year if any are found to be frivolous.
+
+There are no court fees for lawsuits for the first one in the year. Lawsuit filing fees beyond the first one are applicable and up to local states to set the amount.
+
+Innmates of jails and prison will have a web application where they can report corruption of officials. These officials will not be made aware they are being investigated nor who reported them. Random investigations shall take place throughout the year to prevent suspicion. Innmates may receive financial compensation for exposure depending on the level of corruption or fraud exposed. No prison time may be reduced. Upon successful exposure the innmate has the option to be moved to another facility.
+
+Inmates may not get time taken off for good behavior but they may have time added on for infractions.
+
+No vending machines or food allowed during visits from friends or family in prison or jail. Visitors must go through body scans to prevent contraband smuggling. Visitors who are caught with attempt to smuggle contrband must be tried in court. Prisoners caught with contraband can face an additional 3 months may be added to a prisoner's sentence, and double (exponential growth) each additional time caught. Staff who are smuggling, helping smuggling, or turning a blind eye must be prosecuted. Any contraband which makes it into the system must be investigated with all vulnerabilities patched. Methods and techniques which expose how it eas done must be shared on a website with all other jails and prisons. These jails and prisons must implement the patch within 90 days.
+
+Bug bounty program. If a prisoner is able to successfully sneak in contraband and willfully exposes the vulnerability they may be financially rewarded. A web app lets them report the vulnerability and a third party can come and verfiy they have the contraband. They may not be punished or face retribution for exposing the vulnerability. They have the option to move to another facility upon successful exposure. The new facility may not know the reason for transitioning. These exposures must be annonomized on the prisom vulnerability website. The reward comes out of the budget of that particular local department that was exposed.
+
+Special circumstances Raj may impose the death penalty or corporal punishment for heinous crimes or those who have no chance of rehabilitation.
+
+No soliciting prostitution in public.
+
+Boy who cried wolf. If an accusation is false or fraudulent then that goes on the record of person which can be used against them to discredit their testimony of other criminal matters. False testimony shall go on their record for 10 years before being purged. Each perjury may result in doubling of fines/prison time upon each new offense. Regardless of their previous false testimony, investigations must take place.
+
+No social media/content non-educational on Sundays.
+
+Deserting a child (15 and under) is a felony.
+
+An adult can request to move near their parents within a 1km radius.
+
+No alimony upon divorce. Hiding assets or selling them prior on purpose to harm your spouse prior /during divorce is a felony.
+
+Based on DNA each person will get a hash(DNA) for their global ID. 
+
+Medical records will be tied to your global ID and accessible to medical staff. A person must permit which organizations have access to this information. Sharing this information without authorization is subjects to fines and possible jail time for prepretaters and cheifs of organizations if there was an organizational malfeasance and ignorance/failure of best practices to protect the data.
+
+Medical data will use a worldwide schema and data structure that is also human readable (json,yaml,etc). Possibly FHIR based.
+
+Adults without children under the age of 5 must do a minimum of 4 hours a week of community service to retain benefits such as free devices, internet, mobile data, texting, schooling, and free transit (food, shelter and healthcare will always be provided). Children over the age of 4 must be included in the community work with their parents. Imdividuals with income are exempt. You may bank hours if you choose for time off for a vacation, etc. People may register groups and track volunteer hours for participants. There will also be state sponsored events (ocean, rivers, lake, and beach cleanup, street cleanup, children events, local sporting events, events for children, and so on). Doing fraudulent accounting or misrepresenting time spent may result in fines and/or jail time.
+
+There will be a department of community service in each neighborhood.
+
+Peaceful protest do not need permission of the government.
+
+Designing products and goods intentionally to be less durable is illegal.
+
+Must have audit trail for medical records.
+
+Must have audit trail for public video surveillance.
+
+Libraries will be world wide and provide books, magazines, Internet, audio books, movies at a minimum.
+
+No loitering laws for public areas (does not apply if they are disruptive).
+
+Control burns near polulated areas.
+
+Impersonating as others online is illegal. You may be anonymous on apps with less than 1M users. Parody accounts are allowed but must be labeled clearly in all content generated.
+
+Those that go to prison lose any state positions. They may rerun after time served.
+
+Manage sustainable and safe farming. No adverse effects on neighboring environment especially streams, rivers, and other bodies of water.
+
+TODO: Rethink farm policy.
+
+There will be adequate medical staff at prisons.
+
+Impersonation of any government offical or position is a crime
+
+Companies are liable for malicious and fraudulent app, services, and website ads.
+
+Providing and service or product that does not offer what is advertised illegal and the company providing it is liable.
+
+Electricity for automobiles shall not be taxed.
+
+Colleges and universities will have all assignments and homework done in person using either pen/pencil and paper or school controlled laptops.
+
+At all levels of government Raj has the right to fire and replace with a person of his choosing.
+
+Redo supragma for government version. Fork wiki for govpragma.
+
+I internet and phone/text/data will be state run and available for free.
+
+No cloning your own consciousness.
+
+No robotics which are designed to harm humans or animals.
+
+6 month depression boot camp for those that are in a deep depression. This will include therapy, exercise, eating right, etc.
+
+Laws that are rarely enforced and selectively applied can be voided by TODO
+
+No AI can be put into any device for the purpose of malintent or harm to others.
+
+All traffic lights will use AI to optimize traffic.
+
+Products that add sugar must have it clearly labeled on front of packaging.
+
+
+
