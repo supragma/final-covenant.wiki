@@ -947,5 +947,7 @@ All traffic lights will use AI to optimize traffic.
 
 Products that add sugar must have it clearly labeled on front of packaging.
 
+No ads during shows/television. Ads should be clearly separate from the entertainment. No product placement allowed. Entertainment must list sources of funding at the end/credits and list all conflicts of interest. This must be shown in readable font and shown at a readable rate.
+
 
 
