@@ -1056,5 +1056,147 @@ All police cars must be fully equipped with cameras covering all sides.
 Vehicles can be brought to a safe stop remotely at the discretion of an highway patrol officer if a car refuses to pull over after 5 minutes or first sign of wreckless endangerment of the public.
 
 Devices cannot read brain waves without clear and concise consent and must specify what they do with said brain waves.
+There is no minimum wage.
 
+Businesses must be registered at a global level. Creating a new organization should not take longer than 30 minutes and fees for incorporating are 20 paxas (never to increase). Federal, state, or Local governments may have additional requirements but not additional fees.
+
+X Corporation: This refers to a limited liability company or corporation. The owners (shareholders) have limited personal liability for the company's debts and obligations. Their personal assets are protected in case the company goes bankrupt or faces lawsuits.
+
+Z Corporation: Pass-through entity. With this structure, the company's profits and losses "pass through" to the owners' personal tax returns. The owners pay personal income tax on their share of the profits.
+
+Sole prioritorship and Y partnerships: Still require registration but only 5 paxas. Required for taxation purposes. Has no liability protection. Personal assets may be at risk in case if lawsuits based on ownership percentage. 
+
+Each business shall receive a banking account in which initial funding can be sent. Taxation is calculated based on activity there and will be automatically deducted.
+
+While X corporations and Z corporations provide liability protection for owners regarding the corporations' debts and obligations in the normal course of business, this protection does not extend to illegal activities. If an organization, whether an X corporation or a Z corporation, violates laws or regulations, the owners, executives, and other responsible parties within the organization can be held personally liable. There is no indemnification or liability shield for individuals involved in unlawful conduct committed through the corporation."
+
+In other words, the corporate form and liability protection only applies to lawful business activities. If corporate representatives, owners, or management engage in illegal acts through the corporation, they can face personal civil and criminal liability despite the corporation's structure. The corporate veil does not protect against individual liability for illegal actions.
+
+Shell corporations are illegal and movement of money in other to evade taxes can result in fines and jail time of those involved. 
+
+Former employees, owners and executives may be liable for illegal activity at a corporation with no statue of limitations. 
+
+There shall be no tariffs or subsidy between states or countries.
+
+Closing a corporation is free and there is a three year period where it can be revived for double the initial fee. Closing a corporation does not remove legal liabilities from illicit activities.
+
+Apps with bots must label them so. You cannot fake being a human.
+
+No ads during shows/television. Ads should be clearly separate from the entertainment. No product placement allowed. Entertainment must list sources of funding at the end/credits and list all conflicts of interest. This must be shown in readable font and shown at a readable rate.
+
+Will not track off of basic necessities for deportation. There will be no questions ask shelters.
+Outside buying food necessities and shelters, everything else may be used to identify and deport illegal immigrants.
+
+Fruits and vegetables covered by the state will be only in seasonal and local with exceptions for areas that have no seasonal fruits or vegetables.
+
+No public license plate readers. Okay for private areas but data cannot be shared and requires a warrant for authorities to access it.
+
+You can buy charge extra for digital or cash purchases for preference on payment. You can not offer only one option.
+
+TODO: travel law such as TSA. Tickets for travel must include a one regular sized suitcase at 50 lbs. Tallest people for the flight get first option for extra leg room in economy class. Check-in must use DNA check in once technology is available. Wifi just be available at no charge. Devices so not need to be turned off or put in airplane mode. On demand ordering and service requests via app. Passports are issued to everyone by their governments by default as an app. A paper copy costs 50 paxas. Airlines can charge for luggage pickup from home and luggage delivery.
+
+The government will store authentic historical footage that is verfied not to be a deep fake.
+
+Conpanies cannot offer unlimited vacation and must adhere to minimum required vacations subject to local laws.
+
+No incest or beastiality.
+
+False accusations of a crime can result in the false witness to get an equal punishment as what was being accused.
+
+You must be under the age of 65 to run for office until age reversal is possible. Age caps will be removed at a future date. Anyone that runs for office must pass a compency test and pass training on legislation procedure, ethics, and morals.
+
+Politicians are banned from ad hominin attacks and must focus on policy.
+
+Volunteer efforts can be audited. You must show the fruits of your labor or that of your group. Volunteer fraud is a felony.
+
+Social media and other not mission critical websites accounts will be disabled for those who do not do volunteer efforts via IdP.
+
+Phones are restricted if deemed a non volunteer or non excempt person. All websites are inaccessible with the exception of critical apps and websites. Phones must be registered to the person using them, sharing credentials or logins is illegal. Photgraph face verification is required when logging into a new device. Phone calls are limited to 3 a week outside critical phone numbers like 911. Same restrictions apply to public computers such as those at a local library. Texting is limited to approved critical services only. Circumventing restrictions is a felony. Sharing phones is illegal with a non volunteer and heuristics can be used to identify a different user is using someone else's device.
+
+Organic low THC weed is available without prescription, anything stronger requires prescription. Class one drugs all require prescriptions and the doctor cannot decline unless it poses possible death or harm. Class two drugs can be gotten at pharmacies without prescription but requires a conversation about the risks involved. Class three drugs are available through any licensed vendor.
+
+The price of the drugs are based on market rate research and may vary based on black market prices. Black market prices and availability may dictate the cost of drugs (may drive costs up or down). It is a crime to sell any prescription/recreation drugs to someone else.
+
+TODO: Drug classification
+
+New recreational drugs require classification before they are sold. It is a felony to have unclassified drugs outside approved handlers.
+
+TODO: Revamp child neglect punishments.
+
+Mandatory 3 day hold on people who act wreckless while having a high BAC. Blow a 1.5. This will require a minumum of 8 hours therapy and alcohol counseling. Similar program for drug abuse.
+
+States shall collect money from residents and pay a portion of taxes to the federal and world level. Must always maintain a balanced budget. Additional money is paid back to the poorest tax payers first.
+
+Child molestation is a life time offense. Sentencing will be concurrent for each offense and no limit to number of life time sentences.
+
+If someone with mental illness breaks the law and there is low property damage costs and no one is hurt then the person will be taken to a psychiatric ward.
+
+No social media usage allowed in public areas including businesses unless they have a business need. Max 2 hours a day across all social media if not excempt. Tracked using global IDP. Must prompt user of downsides of social media and harm it can cause. Must be 16+ to use. Access is based on wifi.
+
+Limit 3 hours across all video games, tracked with global IDP.
+
+Limit 1 hour pornography across all porn websites, tracked through global IDP. Pornography must put warning prompts about downsides and harm it can cause relationships. Must be 16+ to use. Spouses have access to usage metrics.
+
+If a couple ( married or not) agree in written form that they are exclusive then either of them do infidelity then they commit adultry.
+
+Only authorized fireworks. Private use of fireworks is illegal.
+
+If a married spouse commits adultry or abandons you either emotionally, physically or sexual then you have grounds for divorce with the other party at fault. This requires evidence in written or recorded evidence. Any physical abuse is grounds for at fault divorce. The victim may choose to move out stay on the current residence but within a mile radius of children are shared. In case the offended party fears for their life from retribution then the opposing spouse will be taken to a facility to be geolocation monitored with an ankle bracelet and given therapy until a judge deems them not a threat. The judge may impose further restrictions at their discretion. All shared assets go to offended party. 
+
+Having intercourse with a minor (has not passed the adulthood test and 16 and over) is illegal and punishable with fines and prison time. Discretion of punishment and fines is at the discretion of the judge.
+
+Children (15 and under) must pass a rudimentary reading, writing and math test. Failure of the child to do so by the age of 16 will result in the parents to take a three month course on how to teach a child these skills.
+
+Forever chemicals are banned
+
+The adulthood test is a difficult test about the contents of the 7 habits of highly effective people, how to win friends and influence people, ethics, and teachings of spirtual leaders such as Jesus and the Buddha. Upon passing privileges of adulthood are unlocked.
+
+Parents can track all data and meta data (such as who their children are talking to) of apps their children are signed up for until their child passes the adult test. Child data for apps is not encrypted. This data and meta data requires a warrant for any government officials to access. All access to data requires an audit trail for who accessed it. Data may be soft deleted in the application but only hard deleted 25 years after creation.
+
+Product placement for any media must be credited at credits at end of broadcast.
+
+Politician offical communication is unencrypted and requires a warrant to access.
+
+Sonar use should be limited as to not distribute the whales and other sea creatures.
+
+Herbal and natural remedies must be tried before resorting to modern medicine.
+
+There are no private banks. All bank activities are done through the state.
+
+Press must give equal time to top 5 candidates for any public election with a focus on policy and their character. Candidates must provide documentation on where they stand on important issues and required to detail how they will help the less fortunate.
+
+Software subscriptions cannot be raised on existing customers. They shall be grandfathered in in the price they agreed to upon inital subscription.
+
+Churches and temples will become community centers.
+
+Politicians who intentionally lie during campaigns or in office shall be subject to fines and possible jail time.
+
+There shall be no beach front property. It
+Existing structures will be demolished and turned into public areas unless zoned otherwise by city planners.
+
+Prisoners in prison have the opportunity to adopt a cat given good behavior.
+
+Children must also pass an emotional processing test along with math and reading test previously mentioned.
+
+No selective plant breeding crops. Existing crops which have been selectively bred will be destroyed.
+
+Off duty police officers can not do official work and considered civilians without uniform and body camera. Officers may not use their status for revenge in regards to their civilian life. All conflicts of interest must be identified right after engagement or after arrest.
+
+Officers may only use non lethal weapons to subdue violent criminals.
+
+All police cars must be fully equipped with cameras covering all sides.
+
+Vehicles can be brought to a safe stop remotely at the discretion of an highway patrol officer if a car refuses to pull over after 5 minutes or first sign of wreckless endangerment of the public.
+
+Devices cannot read brain waves without clear and concise consent and must specify what they do with said brain waves.
+
+Only government employees are excempt from community service. Higher tax rates for those who do not participate.
+
+There are no minimum hours of work a week.
+
+Charges are pressed regardless of the victim does not want to press charges.
+
+Malicious and voilent acts during sports will result in charges being pressed.
+
+Victims of violent crime and trauma are required to do counseling and nudged to forgive the perpetrator. 
 
