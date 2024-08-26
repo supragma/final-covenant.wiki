@@ -1200,3 +1200,165 @@ Malicious and voilent acts during sports will result in charges being pressed.
 
 Victims of violent crime and trauma are required to do counseling and nudged to forgive the perpetrator. 
 
+For reprerations must be 50% or more in DNA for targeted races. Taxation after the contribution is applied.
+
+All beaches are public property and must have public entry ways. False signs of them being private are illegal.
+
+Apostasy is legal.
+
+Toll roads or assigned days for busy roads and push people to cheap or free public transit. Find solution to make it fair and equitable. Toll based on income. Dynamic pricing based on use.
+
+Consumers must opt in for data collected for targeted ads.
+
+Remove bans and restrictions for all counties such as for the Olympics.
+
+Discrimination based on race, gender identity, sexual orientation, color, national origin, religion, political affiliation, sex, disability, or age is illegal.
+
+Raj will have a group of 7 individuals as an advisory board to help identify blind spots.
+
+Dogs as pets must be walked daily or the dog will be taken away.
+
+Hand guns are outlawed.
+
+When applying for a patent new innovation must explain how it will benefit society and possible negative outcomes.
+
+No recreational drugs for those who don't volunteer.
+
+No squatter's rights.
+
+Revisit jubilee laws. Personal loans without a contract have no legal protection.
+
+No nudity on content that can be accessed by children. Parents must be present for children with content which does have nudity or sex.
+
+No violence with gore for children with or without parents present.
+
+Children may not have access to firearms. 
+
+Children may not gamble. 
+
+Children may not be out in public without parental supervision between 10pm and 6am.
+
+Children may not get body piercings or tattoos.
+
+Children may not handle it get access to hazardous materials. 
+
+Children may not operate vehicles meant for adults. 
+
+Children may not do labor outside of volunteer work.
+
+Children may not get medical treatment without parental concent excluding life threatening emergencies.
+
+Children may not vote for public elections.
+
+Sex workers must be licensed and credentialed. They must pass yearly on education, training and testing for best practices for safety. Tested at least monthly for STDs. Do therapy at least monthly. Report all customers and on electronic payment system for tracking customers. Married spouses have access to logs of sex worker use. Sex workers have labor rights. Payment must always be up front. Services rendered must be in designated and permitted buildings. Customers must be offered information about the risks and downsides of engaging with sex workers. People exploting sex workers based on positions of power or exortion will suffer fines and jail time. Use of sex workers without all spouses consent is illegal and makes the user at fault in divorce. Customers that use sex workers and sex workers who are not regulated face fines and jail time. Must be an adult (16 and over) for both sex workers and customers.
+
+People may choose to do assisted death given they complete a 6 month bootcamp to first address any mental disorders. After the boot camp of the person still wishes death they must wait one month to get their affairs in order. Anyone who tried to commit unsanctioned suicide will have to undergo the boot camp.
+
+Collusion between competitors will result in jail and fines for the company leadership.
+
+Abadonment of children can lead to house arrest, additional community service, and fines relative to income/net worth.
+
+Vehicles and devices must be completely legal in the state they are sold in. After market purchase shall not be required to make the vehicle or device legal. Example: car comes with front license plate required in California.
+
+Requests to move to other states within a federation shall be granted if passing a lottery or approval of retirement to with on site of location. Work lottery is not available for people from different federations. An equal number of cross federation lottery winners must happen between federations for a move to occur. All spouses must agree to entering the lottery. Requests can request a state or exact location however it is not guaranteed. Failure to move upon approval for moving shall result in a 10 year wait period for further requests to enter the migration lotto.
+
+People running for office must provide a 5 page document detailing where they stand on important topics has specified by the population they are courting.
+
+Criminal threats is a misdemeanor.
+
+If a plaintiff is asking for a continuance and the DA agrees ahead of time then the plaintiff is not required to show up to court or remotely attend.
+
+Unauthorized access to computer systems is illegal. Cyber intrusion of government, corporate or citizens are felonies.
+
+The library system will be scaled up based on usage and statistics.
+
+All sports facilities are open to the public (granted they will not be used for official games or leagues) with strict rules for first come first serve and fairness in participation.
+
+Donkeys shall be allowed to sleep in bathtubs.
+
+Employment contracts shall not have non-compete clauses.
+
+Employers may not discourage unions.
+
+Unions shall not put restrictions on work for union members.
+
+Companies may not declare tax deductions, credits, or depreciation of assets.
+
+Terms of service cannot mandate arbitration or waiver to lawsuits.
+
+The definition of adultery is to do anything sexual in nature with another person without consent of spouse(s). A person who is sleeping with another person who is married without confirming first that their spouse(s) agree (written agreement) also commits adultry. Adultry can result in fines and jail time.
+
+Government employees and politicians shall not take cash or gifts of any kind. Penalties include removal from position, fines and jail time.
+
+At least one parent must be at home and teaching their child or children until the age of 16.
+
+The success of a federation, state or country will be measured with a satisfaction and happiness index.
+
+Undo previous excemption that government employees do not have to do community service. Doing more than 4 hours a week will go towards social credit towards improved housing situation if the volunteer wishes so.
+
+All military bases will be annexed by local authorities. Previous residents are required to remove and dismantle weapons and restore natural habitat harmed by military activities. The local authorities can specify restoration requirements and their timelines which can take no longer than five years before complete handoff. Local authorities have a right to oversee all activities onsite.
+
+Progressive wealth tax on world wide assets:
+- **Low Wealth:**
+  - 0.5% for net assets up to a certain threshold ($1 million 1983 value).
+- **Moderate Wealth:**
+  - 1% for net assets above the initial threshold but below a higher threshold ($10 million).
+- **High Wealth:**
+  - 3% for net assets exceeding the threshold (above $10 million).
+- ** Very High Wealth:**
+  - 5% for net assets exceeding the threshold (above $100 million).
+- **Ultra High Wealth:**
+  - 10% for net asssets exceeding the threshold (above $1 billion)
+
+May require selling of assets to pay taxes if no cash on hand.
+
+Tax rates may change yearly.
+
+Sex dollls are banned. Any sort of sexual machine is banned.
+
+Private citizens may not act (such as negotiations) on behalf of a country.
+
+Proprietary software does not have to be released the first three years. After 3 years it must use a closed sourced licensed. It must become AGPL after 10 years. This does not include updates that have happened within those 3 and 10 years time periods. Releasing a modified version of the code different from what was sold is illegal and subject to fines and jailtime for company leadership.
+
+Only men shall work at a men's prison and women at a women's prison. They must be at completely different facilities.
+
+No pro se in criminal cares. TODO remove all pro se items for criminal cases.
+
+Police use of force should be restricted to the minimum necessary to achieve a lawful objective, ensuring the protection of human life and dignity. Officers must prioritize de-escalation and employ force only when absolutely necessary, in proportion to the threat encountered.
+
+Any individual or entity found to be engaging in financial transactions with friends or family members for the primary purpose of reducing tax liability shall be subject to penalties, including fines and repayment of the avoided taxes, and jail time for the payer and the payee. Fines are relative to income. All such transactions must be reported and documented in full, with the burden of proof on the taxpayer to demonstrate the legitimacy and fair market value of the transactions. The law will be enforced through enhanced audits by tax authorities, who will scrutinize transactions between related parties for signs of tax evasion and impose penalties where necessary.
+
+Must be severely disabled to not be able to do required volunteer work or have a child under 3 years of age.
+
+One use plastics and diapers are banned.
+
+Any gifts, inheritance, or transfers of assets within a calendar year exceeding $100, adjusted to 1983 dollar value using inflation rates, shall be subject to a pro-rated tax starting at 10% and increasing incrementally until reaching 100% for gifts valued up to $25,000, and 500% for gifts exceeding this amount. Taxes shall be enforced on the giver, with specific thresholds and rates determined by the government. 
+
+Inheritance maxes out at 100%.
+
+Prorated tax bracket for gifts and transfers within a calendar year:
+
+- **$100 - $1,000**: 10%
+- **$1,001 - $5,000**: 20%
+- **$5,001 - $10,000**: 40%
+- **$10,001 - $15,000**: 60%
+- **$15,001 - $20,000**: 80%
+- **$20,001 - $25,000**: 100%
+- **Above $25,000**: 200%
+- **Above $100,000**: 300%
+- **Above $1M**: 400%
+- **Above $10M**: 500%
+- **Above $100M: 600%
+- **Above $1B: 700%
+
+Reporting of Employee Expense Accounts
+Law: All companies are required to report employee expense accounts, including detailed descriptions of all expenditures, to tax authorities annually, with any evidence of abuse for reducing tax liability subject to penalties, including fines and disallowance of deductions.
+Enforcement: Tax authorities will conduct regular audits of employee expense accounts, with particular attention to discrepancies or patterns indicative of abuse, and impose penalties where misuse is detected.
+
+Per Person Limits on Company Event Expenses
+Law: Companies must adhere to per person spending limits for company events, which will be established and published by the governing tax authority based on the company’s size, profit margins, and other relevant factors.
+Enforcement: Compliance with spending limits will be monitored through mandatory event reporting and audits, with excess expenditures subject to disallowance as deductible expenses and potential penalties for the company.
+
+Regulation of Family-Run Companies to Prevent Nepotism and Misuse of Funds
+Law: Family-run companies must maintain strict separation between personal and company expenses, with all transactions involving family members subject to enhanced scrutiny and required to be reported in full detail to tax authorities.
+Enforcement: Tax authorities will enforce this law by conducting targeted audits of family-run companies, requiring documentation of the business purpose for all expenses involving family members, and imposing fines, disallowance of deductions, and additional taxes where violations are found.
