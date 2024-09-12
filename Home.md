@@ -89,6 +89,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Families must merge when united through the birth of a child.
 - Day care shall be provided free of charge and state run.
 - One parent can claim parenthood to be a full time job until puberty.
+- There shall be no discrimination based on sexual preference under the eyes of the law.
 - A person can sexually be with as many people as they want granted they notify their other mates.
 - A couple must take child rearing training upon learning that they are having a child.
 - Failure to pass training shall lead to the child being taken away by the state.
