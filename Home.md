@@ -337,6 +337,12 @@ People will live by principles in the new world. The following are in order.
 - Courage
 - Good Temper
 - Temperance
+- Empathy
+- Gratitude
+- Humility
+- Forgiveness
+- Patience
+- Perseverance
 
 
 # TODO
