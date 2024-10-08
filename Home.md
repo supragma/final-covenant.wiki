@@ -1005,11 +1005,11 @@ Child molestation is a life time offense. Sentencing will be concurrent for each
 
 If someone with mental illness breaks the law and there is low property damage costs and no one is hurt then the person will be taken to a psychiatric ward.
 
-No social media usage allowed in public areas including businesses unless they have a business need. Max 2 hours a day across all social media if not excempt. Tracked using global IDP. Must prompt user of downsides of social media and harm it can cause. Must be 16+ to use. Access is based on wifi.
+No social media usage allowed in public areas including businesses unless they have a business need. Max 2 hours a day across all social media if not exempt. Tracked using global IDP. Must prompt user of downsides of social media and harm it can cause. Must be 16+ to use. Access is based on wifi.
 
 Limit 3 hours across all video games, tracked with global IDP.
 
-Limit 1 hour pornography across all porn websites, tracked through global IDP. Pornography must put warning prompts about downsides and harm it can cause relationships. Must be 16+ to use. Spouses have access to usage metrics.
+Limit 15 minutes pornography across all porn websites, tracked through global IDP. Pornography must put warning prompts about downsides and harm it can cause relationships. Must be 16+ to use. Spouses have access to usage metrics.
 
 If a couple ( married or not) agree in written form that they are exclusive then either of them do infidelity then they commit adultry.
 
@@ -1503,7 +1503,7 @@ The philosopher King can override all laws when responding to a crisis. After th
 
 Override daily allowance of porn to 15 minutes a day.  Porn on disk or and media drive is illegal unless homemade or a content creator.
 
-Child pornography is completely illegal and has a minimum sentence of 50 years. Creators of child pornography get a mandatory 100 years minimum sentence. 
+Child pornography is completely illegal and has a minimum sentence of 50 years. Creators of child pornography get a mandatory 100 years minimum sentence. Applies to AI generated content and any artistic depictions in any medium.
 
 Any books or fiction depicting child pornography is banned. Writing such content is a felony.
 
