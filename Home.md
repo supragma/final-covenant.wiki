@@ -1493,7 +1493,7 @@ Online marketplaces which are general stores cannot sell their own brands or giv
 
 Civilian purchases that require shipping from other federations will require a carbon tax (based on amount of carbon used to deliver the package).
 
-Sheela Law: Areas of high density must have walkable commerce areas within 1.5km. Rezone as necessary and prioritze walking and cycling over cars, motorcycles, and other means of transport.
+Sheela Law: Areas of high density must have walkable commerce areas within 1.5km. Rezone as necessary and prioritize walking and cycling over cars, motorcycles, and other means of transport.
 
 Voting in public elections shall not require having to register.
 
