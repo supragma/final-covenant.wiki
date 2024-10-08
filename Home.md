@@ -1369,3 +1369,162 @@ Enforcement: Compliance with spending limits will be monitored through mandatory
 Regulation of Family-Run Companies to Prevent Nepotism and Misuse of Funds
 Law: Family-run companies must maintain strict separation between personal and company expenses, with all transactions involving family members subject to enhanced scrutiny and required to be reported in full detail to tax authorities.
 Enforcement: Tax authorities will enforce this law by conducting targeted audits of family-run companies, requiring documentation of the business purpose for all expenses involving family members, and imposing fines, disallowance of deductions, and additional taxes where violations are found.
+
+Federation Kings may not have more than 2 consecutive terms. Terms are 4 years. After a gap of service they may be assigned another term. Former Kings may not take private sector jobs or provide consulting or lobbying. They may not take any form of payment and must disclose all conflicts of interest. They cannot use their influence to help friends and family in any financial endeavors. They will be given a lifetime pension. The philosper king may assign them a new position upon request. They are granted exemption for limits on number of children and spouses they may have. Their housing shall be top tier for life. These rights may be taken away from the philosopher king under any circumstances. Only the philosper king may bring charges against them and they are open targets to investigation to justify the charges. The philospher king is the judge in the trial against a Federation king and any accomplices.
+
+Upon going out of business a company must agpl any developed software.
+
+A person can not be denied mental health treatment 
+or physical therapy if requested.
+
+A person has the right to peace and quiet from 10am to 6am unless the area is zoned for noise during those hours.
+
+Any financial assistance to a corporation requires market rate equity in return and royalties. Loans shall be illegal. Misuse or embezzlement of public funding will result in jail time and fines.
+
+Hornets will be eradicated.
+
+Books, movies, and other publications cannot be sold after it has entered the public domain.
+
+Todo: regulations for AI
+You cannot use the likeness of someone without with written consent.
+
+Doing any recreational drugs in public is illegal and being found with any drugs without proof of prescription is illegal. Intent to distribute is a felony.
+
+Two hour limit a day for video games. Requires all users to sign into global IdP.
+
+Owners are liable for the actions of their pets.
+
+No phones or tablets for children. Limit of 40 minites of social media per day for 13 and older. Required global IdP for login to track time. Parents must have access to what their children are watching and have parental controls.
+
+Unlawful for any individual or entity to intentionally deceive or mislead another person for the purpose of obtaining money, assets, or financial gain under false pretenses. Any person or entity found guilty of such fraudulent actions shall be subject to criminal prosecution, including fines and imprisonment, and may be required to make full restitution to the victim.
+
+Text books must be supplied by the university.
+
+Media shall not report on legal activity of government officials and private citizens, respecting their privacy unless authorized with written consent of said person.
+
+Cars will require fingerprint reader to verify who's driving.
+
+It is illegal to libel or slander someone.
+
+Government entities will use open source software unless no pausible options exist at the time. They are mandated to switch over once an open source solution exist. Software options must be revisted annually to find replacements for proprietary solutions and those departments with a need must allocate sufficient funds to create their own open source solution if there is absolutely no options existing at the time of vendor selection. Government departments must also put out RFPs for open source solutions that they may fund instead of doing in house development. All RFPs for open source services and solutions must be available on a centralized, freely available website where interested parties may apply. Accepted RFPs will be paid based on certain proposed milestones and internal code audit. AI audits on the code must be done along with 3rd party testing to make sure the software/service meets specifications and load requirements. Software must be done in an agile method allowing the government client to allow for changes as they test the software using actual future users. Vendors must be active participants in the validation process of usefulness of the software or service. Vendors must provide infrastructure as code to ensure the client can run the software themselves if hosting option contracts no longer make sense. Vendors are required to have documentation on the deployment and maintenance upon first delivery of a working solution.
+
+Government departments across states and federations may use their own solutions but once an open source solution is mature enough with support for all required languages and dominates the market the government departments which provide the same services must standardize across states and federations with higher level departments in charge to provide said solutions and software until it is supported as a global solution.
+
+Each government department is mandated to have one software development team of 3 developers, one tester, on UI/UX, one DevOps, and one product manager. This team will be an empowered team using best practices in software development. Hiring for these positions must be done at a state level department for hiring where subject matter experts and people who have had 10 years experience in the  exqct position they are hiring for. These product teams must be in the top 5% of productivity and quality. An existing team from a private company which has shown excellence in their field may be approached and poached for the greater good. Once a government department has no need for a full time software development team that team will be subsumed by a higher level government department until all software development team are at a global level running services and providing software at a global scale.
+
+APIs cannot be copyrighten, trademarked, or made proprietary.
+
+Businesses must pay for utilities such as Internet, power, water, sewage, gas, telephone, etc. These funds are to be reinvested into the infrastructure to optimize for clean and sustainable options.
+
+No targeted ads based on mental or physical traits or illness.
+
+Consumer devices must use standards for data transfer and charging protocols. Digital communication and encryption must use standard and open protocols.
+
+It shall be unlawful for any individual or organization to obtain property, services, or financial gain from another person through the use of threats, intimidation, or coercion.
+
+No amount of alcohol is allowed when driving refusal a breathalyzer is admission of guilt
+
+Applications and other means should not allow for the location of police force or government officials
+
+It shall be unlawful for any individual to offer, give, solicit, or receive anything of value with the intent to influence or be influenced in the performance of official duties or decision-making, including offering or accepting kickbacks in exchange for preferential treatment or contracts.
+
+No gambling on elections.
+
+No disposable diapers. 
+
+Sports injuries for people on college or professional sports requires sign of from a third party doctor not affiliated with the organization in any manner.
+
+No tracking law enforcement or government officals in real time.
+
+All weapons and conventional things such as bats and knives which can be used a weapons shall not be carried by pedestrians in public.
+
+No speed limits when safe to do so. Cars will max out on 45kmh.
+
+Digital contracts or services to be rendered with sex workers are visible to spouses.
+
+Recommendations:
+Update: no requirement to honor your mother or your father or whoever. You decide who to honor.
+
+Have whatever God(s) you want or no God if you like. I suggest believing in an all loving and all understand God, the one that I've experienced.
+
+Try your best not to be jealous. Wish well upon others.
+
+Be present when doing physical activities. 
+
+
+
+Media may not report on on going criminal charges unless the defendant is found guilty.
+
+Undo banning of stock market. Government operated stock market.
+
+If a company is bought by the government at fair market rate then stock holders may reinvest into other stocks tax free. Any cashing out is taxable income.
+
+Each federation can dictate can the number of inbound immigrants annually per state.
+
+Financial instruments are not allowed if it requires borrowing money to do such as shorts, buying on margin, futures contacts, options, any sort of leveraging, 
+
+If companies are listed on the public stock market they must file detailed financial reports including breakdowns for each product that is sold separately or bundled. Must have detailed list of expenses as well.
+
+Companies must share internally salary and wage rates for all employees and contractors.
+
+Insider trading is illegal. Directors and above must declare a purchase or selling of shares 6 months in advance.
+
+As punishment for slavery, straight caucasian men cannot say derogatory or offensive things (including stereotypes) concerning non-caucasian races. No exceptions even for entertainment purposes.
+
+AI resemblance of actors must have written consent to use their likeness.
+
+Eat what tastes good (bugs and shellfish, without additional spices and flavoring is objectively not tasty). Exceptions for endangered animals, cats and dogs.
+
+No tipping. Prices must be transparent for all services and products including all taxes and fees.
+
+Products and services cannot have cancellation fees.
+
+Unprotected sex work requires testing by clients within a 30 day time window.
+
+Jobs cannot require minimum experience, degrees, or certificates unless mandated by the government for certain roles such as a physician. Particular knowledge can be required and tested for in an objective manner.
+
+Knowingly spreading misinformation is illegal. 
+
+AI generated imagery and videos must be marked as such.
+
+Max online purchasing of 1000USD (1983) in paxas currency. Tracked through global IdP across all e-commerce sites. Online stores must include market rate shipping costs. Cost must always be the same for different customers. Government organizations must prioritize local businesses over conglomerates. 
+
+Online marketplaces which are general stores cannot sell their own brands or give brands preferential treatment.
+
+Civilian purchases that require shipping from other federations will require a carbon tax (based on amount of carbon used to deliver the package).
+
+Sheela Law: Areas of high density must have walkable commerce areas within 1.5km. Rezone as necessary and prioritze walking and cycling over cars, motorcycles, and other means of transport.
+
+Voting in public elections shall not require having to register.
+
+Ariel survivance from drones, planes, helicopters, satellites and any other flying object required a warrant unless it is an emergency response. As the response is happening a judge must authorize continuous monitoring within hour of response. 
+
+The philosopher King can override all laws when responding to a crisis. After the crisis or threat is neutralized, a public report must be published explaining the reasons for doing so.
+
+Override daily allowance of porn to 15 minutes a day.  Porn on disk or and media drive is illegal unless homemade or a content creator.
+
+Child pornography is completely illegal and has a minimum sentence of 50 years. Creators of child pornography get a mandatory 100 years minimum sentence. 
+
+Any books or fiction depicting child pornography is banned. Writing such content is a felony.
+
+Local laws and state laws which are not unique to their territory must first get approval from higher systems (eg State, Federal, and Global) in order to prevent a patchwork of overlapping regulation, policy and laws. Higher systems may approve a law only to overturn it later to unify laws.
+
+Taking care of elderly and disabled counts towards community service.
+
+No ads in the sky.
+
+Same sex marriage is legal.
+
+State, Federal, and global mandates can override local laws in that order but must appeal to the higher authority first granted it is towards the greater good.
+
+Food budgets shall be 400 USD of 1983 money per person. This budget may be modified over time depending on food costs and supply. The budget for food resets to 400 USD per month regardless of how much of the budget was used.
+
+No circumcisions for women.
+
+Commute time must be paid as a part of wages. Override on remote policies. Wages for commute is outside salaries.
+
+You may not offer any incentive to vote for you if running for public office.
+
+Civil case winnings are taxable income. 
+
+Gambling and lotto winnings are taxable income.
