@@ -1,5 +1,7 @@
 Welcome to the final-covenant wiki!
 
+# NOTE: THIS IS A DOCUMENT CREATED WHILE EITHER HYPOMANIC OR FULL BLOWN MANIC. I WAS NOT IN MY RIGHT MIND I DO NOT AGREE WITH SOME OF THESE MAKE BELIEVE LAWS WHEN I THOUGHT I WAS JESUS CHRIST. I AM NOT JESUS BUT I AM CRAZY. DON'T EVER LISTEN TO A THING I SAY. DON'T READ THIS DOCUMENT. I KEEP IT AROUND FOR SHITS AND GIGGLES. SOME LATER LAWS OVERRIDE OLDER LAWS AS I LEARN MORE ABOUT THE TOPIC. SOME LAWS WHICH HAVE NOT BEEN OVERWRITTEN MAY CHANGE AS I SEE THINGS MORE CLEARLY. I'M A BIG TIME FLIP FLOPPER.
+
 This document describes a world wide government which is optimized for people.
 
 # Preface
@@ -15,7 +17,7 @@ The governments of old, with a capitalistic system, leaves the poor behind and h
 - You shall fulfill your obligations
 
 ## Elections
-Leaders shall be voted into office for lower levels of office but the overall government is a philosopher king. There shall be one leader for the entire world and sub-leaders for continents, regions/states and local municipalities. Elections will be held for state and local governments. The philosopher king shall appoint leaders for each continent and have discretion over all leadership positions. Continental leaders can remove a state or local leader however the philopher king may create a committee of seven members to investigate possible corruption if warranted. The findings shall be public record once completed. The philopher king may override the request if the case is not strong enough. The same applies for state leaders over local leaders where the continental leaders have discretion on appointment and investigation.
+Leaders shall be voted into office for lower levels of office but the overall government is a philosopher king. There shall be one leader for the entire world and sub-leaders for continents, regions/states and local municipalities. Elections will be held for state and local governments. The philosopher king shall appoint leaders for each continent and have discretion over all leadership positions. Continental leaders can remove a state or local leader however the philosopher king may create a committee of seven members to investigate possible corruption if warranted. The findings shall be public record once completed. The philosopher king may override the request if the case is not strong enough. The same applies for state leaders over local leaders where the continental leaders have discretion on appointment and investigation.
 
 ### Requirements
 - [SuPragma](https://github.com/supragma/supragma/wiki/Leader-Election) shall be used to vote for leaders anonymously.
