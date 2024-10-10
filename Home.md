@@ -176,6 +176,7 @@ Housing is a requirements for all humans and pets. Under the final covenant shel
 - Existing schools will be repurposed for the community and as a location where children can play and socialize.
 - School after puberty is optional.
 - Education level may dictate higher levels of voucher values and housing tiers.
+- Before going into adulthood, children must overcome trauma suffered in their life with a help of a trained therapist. The therapist must give written approval that they have passed the auditing process. The therapist must document all findings and share them with the child and the parents (unless it is related to any kind of advise by said parents in which case it must be reported to child protected services for investigation). Children may petition for a new therapist upon rejection. The therapist must be up front about the right to petition.
 
 ## Commerce
 ### Requirements
